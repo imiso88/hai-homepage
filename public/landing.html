@@ -15,7 +15,7 @@
 <meta name="naver-site-verification" content="450bb1451523283d39193d3ba45df90ff4e69463">
 <link rel="icon" href="/logo.png">
 <link rel="preload" as="image" href="/hero-bright-instructor.webp" imagesrcset="/hero-bright-instructor-mobile.webp 800w, /hero-bright-instructor.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="/hero-cinematic.css?v=20261201-2">
+<link rel="stylesheet" href="/hero-cinematic.css?v=20261201-3">
 <script defer src="/hero-cinematic.js?v=20261201-1"></script>
 <link rel="alternate" type="application/rss+xml" title="휴먼AI융합교육원 인사이트·사례" href="/rss.xml">
 </head><body style="margin:0">
@@ -317,6 +317,7 @@
     .hai-lp .benefit{padding:32px 0 72px}
   }
 </style>
+<a class="skip-link" href="#main">본문 바로가기</a>
 
 <!-- ================= 상단 메뉴바 (스크롤해도 고정) — 로고는 코드에 내장 =================
      웹빌더 자체 헤더를 쓰면 이 <header>와 .header-space를 삭제하세요. -->
@@ -339,6 +340,7 @@
   </div>
 </header>
 <div class="header-space" id="top"></div>
+<main id="main" tabindex="-1">
 <div class="site-slogan">
   <div class="wrap">
     <div class="site-slogan-title">맞춤형 생성형 AI 교육</div>
@@ -617,7 +619,6 @@
     </div>
   </div>
 </section>
-</div>
 <!-- ===================== /휴먼AI융합교육원 랜딩 끝 ===================== -->
 <!-- =====================================================================
   휴먼AI융합교육원 | AX 교육 랜딩 — 2차: 강사 소개 + 후기 + FAQ + 문의 폼
@@ -625,7 +626,6 @@
   · JS 없음 (후기 슬라이드 = CSS 스크롤 스냅, FAQ = <details>)
   · [교체] 표시가 있는 곳만 바꾸면 됩니다
 ===================================================================== -->
-<div class="hai-lp">
 <style>
   /* ---------- 0. 브랜드 토큰 (1차 코드와 동일) ---------- */
   .hai-lp{
@@ -1144,7 +1144,6 @@
     </div>
   </div>
 </section>
-</div>
 <!-- ===================== /2차 섹션 끝 ===================== -->
 <!-- =====================================================================
   휴먼AI융합교육원 | AX 교육 랜딩 — 3차: 진행 프로세스 + 함께한 기관 + 최종 CTA + 푸터 + 플로팅 바
@@ -1152,7 +1151,6 @@
   · 플로팅 문의 바·FAQ 구조화 데이터 포함 — 적용 가이드 참고
   · [교체] 표시가 있는 곳만 바꾸면 됩니다
 ===================================================================== -->
-<div class="hai-lp">
 <style>
   /* ---------- 0. 브랜드 토큰 (1·2차와 동일) ---------- */
   .hai-lp{
@@ -1166,6 +1164,21 @@
   .hai-lp a{text-decoration:none;color:inherit}
   .hai-lp h1,.hai-lp h2,.hai-lp h3{text-wrap:balance}
   .hai-lp .reassure a{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  .hai-lp .skip-link{position:fixed;left:8px;top:-80px;z-index:10002;padding:12px 18px;border-radius:8px;background:#0B2A5B;color:#fff;font-weight:700}
+  .hai-lp .skip-link:focus{top:8px;outline:3px solid #91e6ff}
+  .hai-lp main{display:block;scroll-margin-top:80px}
+  .hai-lp main:focus{outline:none}
+  /* 터치 영역 44px */
+  .hai-lp .h-logo{min-height:44px}
+  .hai-lp .h-cta a.h-ask{height:44px}
+  .hai-lp .burger{width:44px;height:44px}
+  .hai-lp .t-link{min-height:44px;align-items:center}
+  .hai-lp .full-profile{display:inline-flex;align-items:center;min-height:44px;margin-top:6px}
+  .hai-lp .diag-link{margin-top:0;padding:11px 0}
+  .hai-lp .info li a{display:inline-flex;align-items:center;min-height:44px}
+  .hai-lp p a:not([class]){padding-block:14px}
+  .hai-lp .d-cta a{padding-block:15px}
+  @media (max-width:860px){.hai-lp .foot li{padding:0}.hai-lp .foot li a{display:flex;align-items:center;min-height:44px}}
   .hai-lp p,.hai-lp li,.hai-lp small,.hai-lp h3{overflow-wrap:anywhere}  /* 띄어쓰기 없는 긴 단어도 좁은 화면에서 줄바꿈 */
   .hai-lp .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
   .hai-lp .center{text-align:center}
@@ -1348,6 +1361,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- ================= SECTION 12. 푸터 =================
      웹빌더에 기본 푸터가 있으면 이 섹션은 삭제하세요 (중복 방지) -->
