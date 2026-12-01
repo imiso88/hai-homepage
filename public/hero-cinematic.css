@@ -13,7 +13,7 @@
 .hai-lp .hero .checks li::before{background:#1e5bd8}
 .hai-lp .hero .hero-image-credit{position:absolute;left:24px;bottom:22px;z-index:1;font-size:13px;color:#263c50;background:rgba(255,255,255,.94);padding:5px 10px;border-radius:6px}
 .hai-lp .hero .hero-visual{color:var(--ink)}
-.hai-lp .hero .hero-motion-toggle{position:absolute;right:24px;top:16px;border:1px solid #7792a7;border-radius:999px;padding:8px 14px;background:#0b263b;color:#e2edf5;font:inherit;font-size:13px;cursor:pointer;z-index:1;min-height:36px}
+.hai-lp .hero .hero-motion-toggle{position:absolute;right:24px;top:16px;border:1px solid #7792a7;border-radius:999px;padding:8px 14px;background:#0b263b;color:#e2edf5;font:inherit;font-size:13px;cursor:pointer;z-index:1;min-height:44px}
 .hai-lp .hero .hero-motion-toggle:focus-visible{outline:3px solid #91e6ff;outline-offset:4px}
 .hai-lp .hero.is-motion-paused .hero-cinematic img{animation-play-state:paused}
 @keyframes hai-cinematic-drift{from{transform:translateY(-50%) scale(.94)}to{transform:translateY(-50%) scale(1)}}
