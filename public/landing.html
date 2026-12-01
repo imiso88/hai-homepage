@@ -15,8 +15,8 @@
 <meta name="naver-site-verification" content="450bb1451523283d39193d3ba45df90ff4e69463">
 <link rel="icon" href="/logo.png">
 <link rel="preload" as="image" href="/hero-bright-instructor.webp" imagesrcset="/hero-bright-instructor-mobile.webp 800w, /hero-bright-instructor.webp 1600w" imagesizes="100vw">
-<link rel="stylesheet" href="/hero-cinematic.css?v=20261030-2">
-<script defer src="/hero-cinematic.js?v=20261030-2"></script>
+<link rel="stylesheet" href="/hero-cinematic.css?v=20261201-1">
+<script defer src="/hero-cinematic.js?v=20261201-1"></script>
 <link rel="alternate" type="application/rss+xml" title="휴먼AI융합교육원 인사이트·사례" href="/rss.xml">
 </head><body style="margin:0">
 <!-- =====================================================================
@@ -31,7 +31,7 @@
   .hai-lp{
     --navy:#0B2A5B; --blue:#1E5BD8; --sky:#38B6FF;
     --ink:#121826; --sub:#4A5568; --line:#E3E8F0; --bg-soft:#F4F7FC;
-    --grad:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 55%,#38B6FF 100%);
+    --grad:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 55%,#2563EB 100%);
     font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
     color:var(--ink); line-height:1.6; word-break:keep-all; -webkit-font-smoothing:antialiased;
   }
@@ -60,6 +60,8 @@
   .hai-lp .h-cta a{white-space:nowrap;height:42px;padding:0 18px;border-radius:10px;font-size:15px;font-weight:700;display:inline-flex;align-items:center}
   .hai-lp .h-cta .h-ask{background:var(--grad);color:#fff}
   .hai-lp .nav-toggle{position:absolute;opacity:0;pointer-events:none}
+  .hai-lp .nav-toggle:focus-visible ~ .burger{outline:3px solid #1E5BD8;outline-offset:2px}
+  @media (min-width:861px){.hai-lp .nav-toggle{display:none}}
   .hai-lp .burger{display:none;width:42px;height:42px;border-radius:10px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
   .hai-lp .burger span{width:20px;height:2px;background:var(--navy);border-radius:2px;transition:.2s}
   .hai-lp .header-space{height:68px}
@@ -78,6 +80,7 @@
     -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
   .hai-lp .m-track{display:flex;width:max-content;animation:hai-flow 38s linear infinite}
   .hai-lp .marquee:hover .m-track{animation-play-state:paused}
+  .hai-lp:has(.hero.is-motion-paused) .m-track{animation-play-state:paused}
   .hai-lp .m-set{display:flex;gap:16px;padding-right:16px;list-style:none}
   .hai-lp .m-set li{flex:0 0 168px;height:72px;border:1px solid var(--line);border-radius:12px;background:#fff;
     display:flex;align-items:center;justify-content:center;padding:12px 16px;font-size:13px;font-weight:700;color:var(--navy);text-align:center}
@@ -170,7 +173,7 @@
   .hai-lp .pain{padding:100px 0 40px;background:#fff}
   .hai-lp .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
   .hai-lp .pain-card{border:1px dashed #CBD5E1;border-radius:16px;padding:26px;background:#FBFCFE}
-  .hai-lp .pain-card .q{font-size:13px;font-weight:700;color:#94A3B8}
+  .hai-lp .pain-card .q{font-size:13px;font-weight:700;color:#475569}
   .hai-lp .pain-card p{font-size:17px;font-weight:700;margin-top:8px;color:#334155}
   .hai-lp .arrow-down{width:2px;height:56px;margin:36px auto 0;background:linear-gradient(#CBD5E1,var(--blue))}
 
@@ -242,7 +245,7 @@
   .hai-lp .t-top{padding:28px 26px 22px;color:#fff;background:var(--grad)}
   .hai-lp .t-card:nth-child(2) .t-top{background:linear-gradient(135deg,#0B2A5B,#2F6FE4)}
   .hai-lp .t-card:nth-child(3) .t-top{background:linear-gradient(135deg,#0A1A33,#1E5BD8)}
-  .hai-lp .t-card:nth-child(4) .t-top{background:linear-gradient(135deg,#123B7A,#38B6FF)}
+  .hai-lp .t-card:nth-child(4) .t-top{background:linear-gradient(135deg,#123B7A,#2563EB)}
   .hai-lp .t-body .lv{display:inline-block;font-size:12px;font-weight:700;color:#fff;background:var(--navy);padding:2px 8px;border-radius:4px;margin-bottom:6px}
   .hai-lp .t-top small{font-size:13px;opacity:.8;font-weight:600}
   .hai-lp .t-top h3{font-size:22px;font-weight:800;margin-top:6px;letter-spacing:-.5px}
@@ -347,7 +350,7 @@
 <section class="hero">
   <div class="hero-cinematic" aria-hidden="true"><img src="/hero-bright-instructor.webp" srcset="/hero-bright-instructor-mobile.webp 800w, /hero-bright-instructor.webp 1600w" sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async"></div>
   <p class="hero-image-credit">AI로 생성한 이미지입니다.</p>
-  <button class="hero-motion-toggle" type="button" aria-pressed="false">배경 움직임 멈추기</button>
+  <button class="hero-motion-toggle" type="button" aria-pressed="false">화면 움직임 멈추기</button>
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">AX 전환 교육 설계 전문가 배미주 박사</span>
@@ -628,7 +631,7 @@
   .hai-lp{
     --navy:#0B2A5B; --blue:#1E5BD8; --sky:#38B6FF;
     --ink:#121826; --sub:#4A5568; --line:#E3E8F0; --bg-soft:#F4F7FC;
-    --grad:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 55%,#38B6FF 100%);
+    --grad:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 55%,#2563EB 100%);
     font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
     color:var(--ink); line-height:1.6; word-break:keep-all; -webkit-font-smoothing:antialiased;
   }
@@ -663,7 +666,7 @@
   .hai-lp .creds{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;list-style:none}
   .hai-lp .creds li{font-size:15px;padding-left:18px;position:relative}
   .hai-lp .creds li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--blue)}
-  .hai-lp .creds-title{font-size:13px;font-weight:800;color:#94A3B8;letter-spacing:.5px;margin:22px 0 10px}
+  .hai-lp .creds-title{font-size:13px;font-weight:800;color:#475569;letter-spacing:.5px;margin:22px 0 10px}
 
   .hai-lp .lead-card .intro{font-size:16px;font-weight:600;color:var(--navy);margin-top:6px}
   .hai-lp .lead-card .quote{margin-top:16px}
@@ -1155,7 +1158,7 @@
   .hai-lp{
     --navy:#0B2A5B; --blue:#1E5BD8; --sky:#38B6FF;
     --ink:#121826; --sub:#4A5568; --line:#E3E8F0; --bg-soft:#F4F7FC;
-    --grad:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 55%,#38B6FF 100%);
+    --grad:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 55%,#2563EB 100%);
     font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;
     color:var(--ink); line-height:1.6; word-break:keep-all; -webkit-font-smoothing:antialiased;
   }
@@ -1239,7 +1242,7 @@
   .hai-lp button.kakao-fab{border:0;cursor:pointer;font-family:inherit}
   .hai-lp .chat-panel{position:fixed;right:24px;bottom:160px;z-index:10002;width:370px;max-height:calc(100vh - 190px);overflow:auto;border-radius:22px;background:#fff;box-shadow:0 24px 60px rgba(11,42,91,.28);font-size:15px}
   .hai-lp .chat-panel[hidden],.hai-lp .gate[hidden],.hai-lp .cp-hours[hidden]{display:none}
-  .hai-lp .cp-head{position:relative;padding:26px 22px 22px;background:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 60%,#38B6FF 100%);color:#fff}
+  .hai-lp .cp-head{position:relative;padding:26px 22px 22px;background:linear-gradient(135deg,#0B2A5B 0%,#1E5BD8 60%,#2563EB 100%);color:#fff}
   .hai-lp .cp-close{position:absolute;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:15px;cursor:pointer}
   .hai-lp .cp-brand{display:flex;align-items:center;gap:12px}
   .hai-lp .cp-logo{flex:none;width:52px;height:52px;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
