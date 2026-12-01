@@ -5,7 +5,7 @@
   const syncButton = () => {
     const paused = hero.classList.contains('is-motion-paused');
     toggle.setAttribute('aria-pressed', String(paused));
-    toggle.textContent = paused ? '배경 움직임 재생하기' : '배경 움직임 멈추기';
+    toggle.textContent = paused ? '화면 움직임 재생하기' : '화면 움직임 멈추기';
   };
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const respectMotionPreference = () => {

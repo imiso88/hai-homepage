@@ -13,10 +13,10 @@
 .hai-lp .hero .checks li::before{background:#1e5bd8}
 .hai-lp .hero .hero-image-credit{position:absolute;left:24px;bottom:22px;z-index:1;font-size:12px;color:#263c50;background:rgba(255,255,255,.94);padding:5px 10px;border-radius:6px}
 .hai-lp .hero .hero-visual{color:var(--ink)}
-.hai-lp .hero .hero-motion-toggle{position:absolute;right:24px;bottom:18px;border:1px solid #7792a7;border-radius:999px;padding:8px 14px;background:#0b263b;color:#e2edf5;font:inherit;font-size:12px;cursor:pointer;z-index:1;min-height:36px}
+.hai-lp .hero .hero-motion-toggle{position:absolute;right:24px;top:16px;border:1px solid #7792a7;border-radius:999px;padding:8px 14px;background:#0b263b;color:#e2edf5;font:inherit;font-size:12px;cursor:pointer;z-index:1;min-height:36px}
 .hai-lp .hero .hero-motion-toggle:focus-visible{outline:3px solid #91e6ff;outline-offset:4px}
 .hai-lp .hero.is-motion-paused .hero-cinematic img{animation-play-state:paused}
 @keyframes hai-cinematic-drift{from{transform:translateY(-50%) scale(.94)}to{transform:translateY(-50%) scale(1)}}
-@media(max-width:900px){.hai-lp section.hero{padding-bottom:calc(56.25vw + 110px)}.hai-lp .hero .hero-cinematic{top:auto;bottom:85px;height:56.25vw}.hai-lp .hero-cinematic img{object-position:center;transform-origin:center}.hai-lp section.hero::after{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.97) 50%,rgba(255,255,255,0) 75%)}.hai-lp .hero .hero-image-credit{left:16px;bottom:60px}.hai-lp .hero .hero-motion-toggle{right:16px;bottom:14px}}
+@media(max-width:900px){.hai-lp section.hero{padding-bottom:calc(56.25vw + 110px)}.hai-lp .hero .hero-cinematic{top:auto;bottom:85px;height:56.25vw}.hai-lp .hero-cinematic img{object-position:center;transform-origin:center}.hai-lp section.hero::after{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.97) 50%,rgba(255,255,255,0) 75%)}.hai-lp .hero .hero-image-credit{left:16px;bottom:60px}.hai-lp .hero .hero-motion-toggle{top:auto;right:auto;left:16px;bottom:14px}}
 @media(max-width:900px){.hai-lp .hero-cinematic img{-webkit-mask-image:linear-gradient(180deg,transparent 0%,#000 12%);mask-image:linear-gradient(180deg,transparent 0%,#000 12%)}}
 @media(prefers-reduced-motion:reduce){.hai-lp .hero-cinematic img{animation:none;transform:translateY(-50%)}.hai-lp .hero.is-motion-enabled .hero-cinematic img{animation:hai-cinematic-drift 12s ease-in-out infinite alternate}.hai-lp section.hero.is-motion-paused .hero-cinematic img{animation-play-state:paused}}
