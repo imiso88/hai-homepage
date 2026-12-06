@@ -22,7 +22,7 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return {
-      beforeFiles: [{ source: "/", destination: "/landing.html" }],
+      beforeFiles: [{ source: "/", destination: "/landing.html" }, { source: "/en", destination: "/en.html" }],
       afterFiles: [],
       fallback: [],
     };
