@@ -254,6 +254,14 @@
 
   /* ---------- 5. 교육 트랙 3종 + 커리큘럼 다운로드 (혜택 섹션 ②) ---------- */
   .hai-lp .tracks{padding:100px 0;background:var(--bg-soft)}
+  .hai-lp .university-track{margin-top:16px;scroll-margin-top:120px}
+  .hai-lp .university-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:12px}
+  .hai-lp .university-paths h4{font-size:18px;color:var(--navy)}
+  .hai-lp .university-paths ol{padding-left:24px;margin:12px 0 18px}
+  .hai-lp .university-paths ol li{padding-left:4px}
+  .hai-lp .university-paths ol li::before{content:none}
+  .hai-lp .university-note{margin-top:12px}
+  @media(max-width:740px){.hai-lp .university-paths{grid-template-columns:1fr}}
   .hai-lp .track-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
   .hai-lp .t-card{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;
     border:1px solid var(--line)}
@@ -363,7 +371,7 @@
 <div class="site-slogan">
   <div class="wrap">
     <div class="site-slogan-title">맞춤형 생성형 AI 교육</div>
-    <div class="site-slogan-audience">정부부처·지자체·공공기관·기업 대상</div>
+    <div class="site-slogan-audience">정부부처·지자체·공공기관·기업·대학 대상</div>
   </div>
 </div>
 
@@ -518,12 +526,12 @@
   </div>
 </section>
 
-<!-- ================= SECTION 4. 교육 트랙 4종 ================= -->
+<!-- ================= SECTION 4. 교육 트랙 5종 ================= -->
 <section class="tracks" id="programs">
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">교육 프로그램</span>
-      <h2 class="sec-title" style="margin-top:16px">공공기관 AI 교육부터 기업 AI 교육까지,<br>대상별 4가지 트랙으로 설계합니다</h2>
+      <h2 class="sec-title" style="margin-top:16px">공공기관·기업·대학을 위한<br>대상별 5가지 생성형 AI 교육 트랙</h2>
       <p class="sec-sub">ChatGPT·Claude·Gemini 등 최신 AI 도구의 새 기능을 실제 업무에 적용하고,<br>모든 트랙에 <b>개인정보보호</b> 실습을 기본으로 넣었습니다.</p>
     </div>
 
@@ -598,6 +606,43 @@
         </div>
       </div>
     </div>
+
+    <section class="t-card university-track" id="university-ai" aria-labelledby="university-ai-title">
+      <div class="t-top">
+        <small>TRACK 05 · UNIVERSITY</small>
+        <h3 id="university-ai-title">대학 AI 교육 · 교수법과 학습·연구</h3>
+      </div>
+      <div class="t-body">
+        <p class="for">대학 교수자 · 학부생 · 대학원생</p>
+        <div class="university-paths">
+          <div>
+            <h4>교수자 과정 · AI 활용 교수법</h4>
+            <ul>
+              <li>교과목 학습목표에 맞춰 수업 활동·실습·형성평가 설계</li>
+              <li>과제 루브릭과 피드백 작성, 가상 답안으로 채점 기준 점검</li>
+              <li>Gemini로 수업용 AI 조교를 만들고 답변 범위와 교수자 검토 기준 설정</li>
+              <li>과제의 AI 사용 허용 범위와 사용 내역 표기 기준 작성</li>
+            </ul>
+            <div class="deliv">수업 설계안 · 평가 루브릭 · AI 조교 시제품</div>
+            <p class="for university-note">청주대·차의과학대·대진대 교수법 교육 사례를 바탕으로 구성했습니다. 대진대 실습에서는 Gemini 기반 AI 조교와 평가 루브릭을 다룹니다.</p>
+          </div>
+          <div>
+            <h4>학생 과정 · AI 활용 학습·연구</h4>
+            <p class="for university-note">자연과학 특화 5차시 예시</p>
+            <ol>
+              <li>연구·학습을 위한 생성형 AI 활용 원칙과 정밀 프롬프트 설계</li>
+              <li>논문·선행연구 탐색, 원문을 확인한 핵심 요약과 문헌 리뷰 구조화</li>
+              <li>공개·가상 실험 데이터 정리, 시각화와 통계 결과 해석</li>
+              <li>연구보고서·과제·발표자료 작성과 반복 연구 행정 업무 자동화</li>
+              <li>맞춤형 연구 보조 AI 에이전트 제작, 연구윤리와 팩트체크</li>
+            </ol>
+            <div class="deliv">문헌 리뷰 표 · 데이터 시각화 · 연구 보조 AI 에이전트 시제품</div>
+          </div>
+        </div>
+        <p class="for university-note">실습에는 공개 자료나 가상 자료를 사용합니다. 인용·수치는 원문과 대조하고, 평가와 연구 결과는 교수자와 연구자가 최종 확인합니다.</p>
+        <a class="t-link" href="#contact">대학 맞춤 교육 문의하기</a>
+      </div>
+    </section>
 
     <!-- 하단 문의 배너 -->
     <div class="cta-band">
@@ -1099,12 +1144,13 @@
             <label><input type="checkbox" name="트랙" value="기업 맞춤형 AI 실무"><span>기업 맞춤형 AI 실무</span></label>
             <label><input type="checkbox" name="트랙" value="AX 전략·리더십"><span>AX 전략·리더십</span></label>
             <label><input type="checkbox" name="트랙" value="업무자동화·AI 에이전트"><span>업무자동화·AI 에이전트</span></label>
+            <label><input type="checkbox" name="트랙" value="대학 AI 교육"><span>대학 AI 교육</span></label>
             <label><input type="checkbox" name="트랙" value="미정"><span>아직 모르겠어요</span></label>
           </div>
         </fieldset>
         <div class="f-row">
           <div class="f"><label for="tg">교육 대상</label>
-            <select id="tg" name="교육대상"><option value="">선택</option><option>공무원</option><option>교사·교직원</option><option>기업 실무자</option><option>팀장·관리자</option><option>임원·경영진</option><option>일반 시민</option><option>기타</option></select></div>
+            <select id="tg" name="교육대상"><option value="">선택</option><option>공무원</option><option>교사·교직원</option><option>대학 교수자</option><option>학부생</option><option>대학원생</option><option>기업 실무자</option><option>팀장·관리자</option><option>임원·경영진</option><option>일반 시민</option><option>기타</option></select></div>
           <div class="f"><label for="bg">교육 예산</label><input id="bg" name="교육예산" maxlength="100" placeholder="예) 300만 원 내외 / 미정"></div>
         </div>
         <div class="f"><label for="ms">희망 주제 · 문의 내용</label><textarea id="ms" name="문의내용" placeholder="정해진 것만 적어주셔도 됩니다.&#10;예) 11월 중 3시간, 30명, 보고서 작성 실습 위주 / 아직 미정"></textarea></div>
@@ -1401,6 +1447,7 @@
           <li><a href="#contact">기업 맞춤형 AI 실무</a></li>
           <li><a href="#contact">AX 전략 · 리더십</a></li>
           <li><a href="#contact">업무자동화 · AI 에이전트</a></li>
+          <li><a href="#university-ai">대학 AI 교육</a></li>
           <li><a href="#principles">AI 리터러시</a></li>
           <li><a href="#principles">AI 윤리</a></li>
           <li><a href="#principles">개인정보 보호</a></li>
