@@ -254,7 +254,7 @@
 
   /* ---------- 5. 교육 트랙 3종 + 커리큘럼 다운로드 (혜택 섹션 ②) ---------- */
   .hai-lp .tracks{padding:100px 0;background:var(--bg-soft)}
-  .hai-lp .university-track{margin-top:16px;scroll-margin-top:120px}
+  .hai-lp .university-track{scroll-margin-top:120px}
   .hai-lp .university-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:12px}
   .hai-lp .university-paths h4{font-size:18px;color:var(--navy)}
   .hai-lp .university-paths ol{padding-left:24px;margin:12px 0 18px}
@@ -262,7 +262,16 @@
   .hai-lp .university-paths ol li::before{content:none}
   .hai-lp .university-note{margin-top:12px}
   @media(max-width:740px){.hai-lp .university-paths{grid-template-columns:1fr}}
-  .hai-lp .track-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+  .hai-lp .track-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:32px}
+  .hai-lp .tracks .track-grid{grid-template-columns:1fr}
+  .hai-lp .track-grid details.t-card{display:block}
+  .hai-lp .track-grid summary.t-top{display:block;position:relative;cursor:pointer;list-style:none;padding:16px 54px 16px 22px}
+  .hai-lp .track-grid summary::-webkit-details-marker{display:none}
+  .hai-lp .track-grid summary::after{content:"";position:absolute;right:23px;top:50%;width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
+  .hai-lp .track-grid details[open] summary::after{transform:translateY(-20%) rotate(225deg)}
+  .hai-lp .track-grid summary:focus-visible{outline:3px solid white;outline-offset:-5px}
+  .hai-lp .track-grid .t-top h3{font-size:20px;margin-top:2px}
+  .hai-lp .track-audience{display:block;font-size:14px;margin-top:4px}
   .hai-lp .t-card{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;
     border:1px solid var(--line)}
   .hai-lp .t-top{padding:28px 26px 22px;color:#fff;background:var(--grad)}
@@ -537,10 +546,9 @@
 
     <div class="track-grid">
       <!-- 트랙 1 -->
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 01 · PUBLIC</small><h3>공공기관 AI 업무활용</h3></div>
+      <details class="t-card" name="training-track">
+        <summary class="t-top"><small>TRACK 01 · PUBLIC</small><h3>공공기관 AI 업무활용</h3><span class="track-audience">공무원 AI 교육 · 중앙부처·지자체·교육청, 교사</span></summary>
         <div class="t-body">
-          <p class="for">공무원 AI 교육 · 중앙부처·지자체·교육청, 교사</p>
           <ul>
             <li>정보 등급별 AI 활용 원칙과 최신 도구 이해</li>
             <li>보고서·민원 답변·기관 양식 문서 효율화</li>
@@ -553,12 +561,11 @@
           <a class="t-link" href="public-ai-training.html">공공기관 AI 교육 과정 보기 <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#download" data-gate="brochure">상세 커리큘럼 받기 <span>↓</span></a>
         </div>
-      </div>
+      </details>
       <!-- 트랙 2 -->
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 02 · ENTERPRISE</small><h3>기업 맞춤형 AI 실무</h3></div>
+      <details class="t-card" name="training-track">
+        <summary class="t-top"><small>TRACK 02 · ENTERPRISE</small><h3>기업 맞춤형 AI 실무</h3><span class="track-audience">직무·직급별 기업 실무자, 팀장</span></summary>
         <div class="t-body">
-          <p class="for">직무·직급별 기업 실무자, 팀장</p>
           <ul>
             <li>직무별 프롬프트·프로젝트 설계</li>
             <li>딥 리서치 기획안과 데이터 분석</li>
@@ -570,12 +577,11 @@
           <a class="t-link" href="corporate-ai-training.html">생성형 AI 기업교육 과정 보기 <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#download" data-gate="brochure">상세 커리큘럼 받기 <span>↓</span></a>
         </div>
-      </div>
+      </details>
       <!-- 트랙 3 -->
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 03 · LEADERSHIP</small><h3>AX 전략 · 리더십</h3></div>
+      <details class="t-card" name="training-track">
+        <summary class="t-top"><small>TRACK 03 · LEADERSHIP</small><h3>AX 전략 · 리더십</h3><span class="track-audience">임원 · 부서장 · 관리자</span></summary>
         <div class="t-body">
-          <p class="for">임원 · 부서장 · 관리자</p>
           <ul>
             <li>AI 에이전트 시대, 조직 업무의 변화</li>
             <li>부서별 AI 활용 격차와 도입 우선순위</li>
@@ -587,12 +593,11 @@
           <a class="t-link" href="executive-ax-training.html">AX 전환 교육 과정 보기 <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#download" data-gate="brochure">상세 커리큘럼 받기 <span>↓</span></a>
         </div>
-      </div>
+      </details>
       <!-- 트랙 4 -->
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 04 · AUTOMATION</small><h3>업무자동화 · AI 에이전트</h3></div>
+      <details class="t-card" name="training-track">
+        <summary class="t-top"><small>TRACK 04 · AUTOMATION</small><h3>업무자동화 · AI 에이전트</h3><span class="track-audience">반복 업무를 줄이고 싶은 실무자·담당 부서</span></summary>
         <div class="t-body">
-          <p class="for">반복 업무를 줄이고 싶은 실무자·담당 부서</p>
           <ul>
             <li>반복 업무 찾기와 자동화 설계</li>
             <li>업무 비서(스킬)·AI 에이전트에 일 맡기기</li>
@@ -604,47 +609,56 @@
           <a class="t-link" href="ai-automation-training.html">AI 업무자동화 교육 과정 보기 <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#download" data-gate="brochure">상세 커리큘럼 받기 <span>↓</span></a>
         </div>
-      </div>
-    </div>
-
-    <section class="t-card university-track" id="university-ai" aria-labelledby="university-ai-title">
-      <div class="t-top">
-        <small>TRACK 05 · UNIVERSITY</small>
-        <h3 id="university-ai-title">대학 AI 교육 · 교수법과 학습·연구</h3>
-      </div>
-      <div class="t-body">
-        <p class="for">대학 교수자 · 학부생 · 대학원생</p>
-        <p class="university-note"><strong>교수자와 학생 과정 모두 맞춤형으로 진행합니다.</strong> 교수자 과정은 교과목의 학습목표와 과제·평가 방식에 맞춰 설계합니다. 학생 과정은 전공·학년·AI 활용 수준과 학습·연구 목표에 맞춰 실습 자료와 결과물을 조정합니다.</p>
-        <div class="university-paths">
-          <div>
-            <h4>교수자 과정 · AI 활용 교수법</h4>
-            <ul>
-              <li>교과목 학습목표에 맞춰 수업 활동·실습·형성평가 설계</li>
-              <li>Gemini로 평가요소를 정하고, 답안에서 관찰할 수 있는 수준별 기준을 작성한 뒤 루브릭의 모호한 항목 점검</li>
-              <li>Gemini Canvas로 가상 답안의 평가 근거와 피드백 초안을 정리하는 평가 지원 에이전트 제작</li>
-              <li>과제별 AI 사용 범위(금지·조건부 허용·적극 허용)와 사용 내역 표기 기준을 수업계획서에 작성</li>
-            </ul>
-            <div class="deliv">수업 설계안 · 평가 루브릭 · 평가 지원 에이전트 시제품</div>
-            <p class="for university-note"><strong>AI 시대, 교수는 무엇을 평가해야 할까요?</strong> 과제별 AI 사용 범위와 평가 기준을 미리 공개하고, 결과물과 함께 학생이 근거를 검증하고 판단한 과정을 평가합니다. AI는 답안의 근거와 피드백 초안을 정리하고, 최종 점수는 교수가 확정합니다.</p>
-            <a class="t-link" href="https://miso66.tistory.com/81">AI 시대 대학 과제 평가 방법 읽기</a>
+      </details>
+      <details class="t-card university-track" name="training-track" id="university-ai">
+        <summary class="t-top">
+          <small>TRACK 05 · UNIVERSITY</small>
+          <h3>대학 생성형 AI 교육</h3>
+          <span class="track-audience">대학 교수자 · 학부생 · 대학원생</span>
+        </summary>
+        <div class="t-body">
+          <p class="university-note"><strong>교수자와 학생 과정 모두 맞춤형으로 진행합니다.</strong> 교수자 과정은 교과목의 학습목표와 과제·평가 방식에 맞춰 설계합니다. 학생 과정은 전공·학년·AI 활용 수준과 학습·연구 목표에 맞춰 실습 자료와 결과물을 조정합니다.</p>
+          <div class="university-paths">
+            <div>
+              <h4>교수자 과정 · AI 활용 교수법</h4>
+              <ul>
+                <li>교과목 학습목표에 맞춰 수업 활동·실습·형성평가 설계</li>
+                <li>Gemini로 평가요소를 정하고, 답안에서 관찰할 수 있는 수준별 기준을 작성한 뒤 루브릭의 모호한 항목 점검</li>
+                <li>Gemini Canvas로 가상 답안의 평가 근거와 피드백 초안을 정리하는 평가 지원 에이전트 제작</li>
+                <li>과제별 AI 사용 범위(금지·조건부 허용·적극 허용)와 사용 내역 표기 기준을 수업계획서에 작성</li>
+              </ul>
+              <div class="deliv">수업 설계안 · 평가 루브릭 · 평가 지원 에이전트 시제품</div>
+              <p class="for university-note"><strong>AI 시대, 교수는 무엇을 평가해야 할까요?</strong> 과제별 AI 사용 범위와 평가 기준을 미리 공개하고, 결과물과 함께 학생이 근거를 검증하고 판단한 과정을 평가합니다. AI는 답안의 근거와 피드백 초안을 정리하고, 최종 점수는 교수가 확정합니다.</p>
+              <a class="t-link" href="https://miso66.tistory.com/81">AI 시대 대학 과제 평가 방법 읽기</a>
+            </div>
+            <div>
+              <h4>학생 과정 · AI 활용 학습·연구</h4>
+              <p class="for university-note">자연과학 특화 5차시 예시</p>
+              <ol>
+                <li>연구·학습을 위한 생성형 AI 활용 원칙과 정밀 프롬프트 설계</li>
+                <li>논문·선행연구 탐색, 원문을 확인한 핵심 요약과 문헌 리뷰 구조화</li>
+                <li>공개·가상 실험 데이터 정리, 시각화와 통계 결과 해석</li>
+                <li>연구보고서·과제·발표자료 작성과 반복 연구 행정 업무 자동화</li>
+                <li>맞춤형 연구 보조 AI 에이전트 제작, 연구윤리와 팩트체크</li>
+              </ol>
+              <div class="deliv">문헌 리뷰 표 · 데이터 시각화 · 연구 보조 AI 에이전트 시제품</div>
+            </div>
           </div>
-          <div>
-            <h4>학생 과정 · AI 활용 학습·연구</h4>
-            <p class="for university-note">자연과학 특화 5차시 예시</p>
-            <ol>
-              <li>연구·학습을 위한 생성형 AI 활용 원칙과 정밀 프롬프트 설계</li>
-              <li>논문·선행연구 탐색, 원문을 확인한 핵심 요약과 문헌 리뷰 구조화</li>
-              <li>공개·가상 실험 데이터 정리, 시각화와 통계 결과 해석</li>
-              <li>연구보고서·과제·발표자료 작성과 반복 연구 행정 업무 자동화</li>
-              <li>맞춤형 연구 보조 AI 에이전트 제작, 연구윤리와 팩트체크</li>
-            </ol>
-            <div class="deliv">문헌 리뷰 표 · 데이터 시각화 · 연구 보조 AI 에이전트 시제품</div>
-          </div>
+          <p class="for university-note">실습에는 공개 자료나 가상 자료를 사용합니다. 인용·수치는 원문과 대조하고, 평가와 연구 결과는 교수자와 연구자가 최종 확인합니다.</p>
+          <a class="t-link" href="/university-ai-training.html">대학 생성형 AI 교육 상세 보기</a>
+          <a class="t-link" href="#contact">대학 맞춤 교육 문의하기</a>
         </div>
-        <p class="for university-note">실습에는 공개 자료나 가상 자료를 사용합니다. 인용·수치는 원문과 대조하고, 평가와 연구 결과는 교수자와 연구자가 최종 확인합니다.</p>
-        <a class="t-link" href="#contact">대학 맞춤 교육 문의하기</a>
-      </div>
-    </section>
+      </details>
+    </div>
+    <script>
+      (function () {
+        function openUniversityTrack() {
+          if (location.hash === '#university-ai') document.getElementById('university-ai').open = true;
+        }
+        openUniversityTrack();
+        window.addEventListener('hashchange', openUniversityTrack);
+      })();
+    </script>
 
     <!-- 하단 문의 배너 -->
     <div class="cta-band">
