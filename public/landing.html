@@ -18,6 +18,20 @@
 <link rel="stylesheet" href="/hero-cinematic.css?v=20261201-3">
 <script defer src="/hero-cinematic.js?v=20261201-1"></script>
 <link rel="alternate" type="application/rss+xml" title="휴먼AI융합교육원 인사이트·사례" href="/rss.xml">
+<link rel="alternate" hreflang="ko" href="https://www.humanai-edu.kr/">
+<link rel="alternate" hreflang="en" href="https://www.humanai-edu.kr/en">
+<link rel="alternate" hreflang="x-default" href="https://www.humanai-edu.kr/">
+<style>
+  /* 언어 전환 (한국어 ↔ English) */
+  .hai-lp .h-cta a.h-lang{height:38px;padding:0 13px;border-radius:999px;border:1px solid #C9D6EE;background:#fff;
+    color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.6px}
+  .hai-lp .h-cta a.h-lang:hover{border-color:var(--blue);color:var(--blue);background:#F2F6FF}
+  .hai-lp .h-nav a.nav-lang{display:none}
+  @media (max-width:860px){
+    .hai-lp .h-cta a.h-lang{display:none}
+    .hai-lp .h-nav a.nav-lang{display:block;color:var(--blue);font-weight:800}
+  }
+</style>
 </head><body style="margin:0">
 <!-- =====================================================================
   휴먼AI융합교육원 | AX 교육 랜딩 — 히어로 + 혜택 섹션 (v1)
@@ -332,8 +346,10 @@
       <a href="#instructor">강사 소개</a>
       <a href="#faq">자주 묻는 질문</a>
       <a href="#diagnosis">무료 AX 진단</a>
+      <a class="nav-lang" href="/en" hreflang="en" lang="en">English (EN)</a>
     </nav>
     <div class="h-cta">
+      <a class="h-lang" href="/en" hreflang="en" lang="en" aria-label="View this page in English">EN</a>
       <a class="h-ask" href="#contact">교육 문의</a>
     </div>
     <label class="burger" for="hai-nav" aria-label="메뉴"><span></span><span></span><span></span></label>
