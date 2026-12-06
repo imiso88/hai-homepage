@@ -285,7 +285,7 @@
     .hai-lp .nav-toggle:checked ~ .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
     .hai-lp .nav-toggle:checked ~ .burger span:nth-child(2){opacity:0}
     .hai-lp .nav-toggle:checked ~ .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-    .hai-lp .h-cta{margin-left:auto}
+    .hai-lp .h-cta{margin-left:auto;gap:6px}
     .hai-lp .m-set li{flex-basis:136px;height:60px}
     .hai-lp .hero{padding:64px 0 72px}
     .hai-lp .hero-grid{grid-template-columns:1fr;gap:48px}
@@ -300,10 +300,11 @@
     .hai-lp .diag{padding:72px 0}
     .hai-lp .diag-box{padding:30px 18px;border-radius:22px}
     .hai-lp .d-cta .btn{width:100%}
+    .hai-lp .hai-header .wrap{gap:12px}
     .hai-lp .h-logo{font-size:15px;gap:8px}
     .hai-lp .ob-list em{display:none}
     .hai-lp .h-logo img{height:16px;width:auto}
-    .hai-lp .h-cta .h-ask{padding:0 14px;font-size:14px}
+    .hai-lp .h-cta .h-ask{padding:0 12px;font-size:13px}
     .hai-lp .benefit-grid,.hai-lp .m-grid{grid-template-columns:1fr}
     .hai-lp .method{padding:72px 0}
     .hai-lp .cta-band{padding:28px 22px}
@@ -696,7 +697,7 @@
 </style>
 <style>
   /* Language switch (English page ↔ Korean page) */
-  .hai-lp .h-cta a.h-lang{height:38px;padding:0 13px;border-radius:999px;border:1px solid #C9D6EE;background:#fff;
+  .hai-lp .h-cta a.h-lang{order:-1;flex:0 0 auto;height:38px;padding:0 13px;border-radius:999px;border:1px solid #C9D6EE;background:#fff;
     color:var(--navy);font-size:13px;font-weight:800;letter-spacing:.6px}
   .hai-lp .h-cta a.h-lang:hover{border-color:var(--blue);color:var(--blue);background:#F2F6FF}
   .hai-lp .h-nav a.nav-lang{display:none}
@@ -704,7 +705,8 @@
   @media (max-width:1160px){.hai-lp .h-logo .logo-full{display:none}.hai-lp .h-logo .logo-short{display:inline}}
   @media (max-width:480px){.hai-lp .h-logo .logo-short{display:none}}
   @media (max-width:860px){
-    .hai-lp .h-cta a.h-lang{display:none}
+    /* Keep the language switch in the header on mobile — small pill right of the CTA, just left of the menu button */
+    .hai-lp .h-cta a.h-lang{order:1;height:32px;padding:0 10px;font-size:12px;letter-spacing:.4px}
     .hai-lp .h-nav a.nav-lang{display:block;color:var(--blue);font-weight:800}
   }
 </style>
@@ -725,8 +727,9 @@
       <a class="nav-lang" href="/" hreflang="ko" lang="ko">한국어 (KR)</a>
     </nav>
     <div class="h-cta">
-      <a class="h-lang" href="/" hreflang="ko" lang="ko" aria-label="View this page in Korean">KR</a>
       <a class="h-ask" href="#contact">Training inquiry</a>
+      <!-- Desktop order puts the switch first; on mobile it sits just left of the menu button -->
+      <a class="h-lang" href="/" hreflang="ko" lang="ko" aria-label="View this page in Korean">KR</a>
     </div>
     <label class="burger" for="hai-nav" aria-label="Menu"><span></span><span></span><span></span></label>
   </div>
