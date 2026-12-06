@@ -226,7 +226,7 @@
   .hai-lp .d-steps{list-style:none;display:grid;gap:8px;margin-top:16px}
   .hai-lp .d-steps li{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:12px;background:var(--bg-soft);font-size:14px;color:var(--sub)}
   .hai-lp .d-steps li i{flex:0 0 28px;height:28px;border-radius:8px;background:#E3E8F0;color:var(--navy);font-style:normal;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
-  .hai-lp .d-steps li b{color:var(--ink);font-size:15px;margin-right:6px}
+  .hai-lp .d-steps li b{color:var(--ink);font-size:15px}
   .hai-lp .d-steps li.on{background:#E8F0FF;outline:2px solid var(--blue)}
   .hai-lp .d-steps li.on i{background:var(--grad);color:#fff}
   .hai-lp .d-card .d-out{margin-top:14px;font-size:13px;color:var(--sub);border-top:1px solid var(--line);padding-top:12px}
@@ -252,7 +252,7 @@
   .hai-lp .t-body li.pv b{color:var(--blue)}
   .hai-lp .t-body li::before{content:"";position:absolute;left:2px;top:15px;width:6px;height:6px;border-radius:50%;background:var(--sky)}
   .hai-lp .deliv{font-size:13px;font-weight:700;color:var(--navy);background:var(--bg-soft);padding:9px 12px;border-radius:8px;margin-bottom:14px}
-  .hai-lp .deliv::before{content:"교육 후 산출물 · ";color:var(--blue)}
+  .hai-lp .deliv::before{content:"Post-training output · ";color:var(--blue)}
   .hai-lp .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:22px}
   .hai-lp .tags span{font-size:13px;color:var(--blue);background:#E8F0FF;padding:3px 9px;border-radius:6px}
   .hai-lp .t-link{margin-top:auto;font-size:15px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;
@@ -393,7 +393,7 @@
   .hai-lp .c-card .who{font-size:13px;font-weight:800;color:var(--blue)}
   .hai-lp .c-card h3{font-size:20px;font-weight:800;margin:8px 0 14px;letter-spacing:-.5px}
   .hai-lp .c-card .task{font-size:14px;color:var(--sub);margin-bottom:10px;padding-left:12px;border-left:3px solid #C9D6EE}
-  .hai-lp .c-card .task b{color:var(--navy);margin-right:4px}
+  .hai-lp .c-card .task b{color:var(--navy)}
   .hai-lp .c-card .res{font-size:15px;color:var(--ink);background:var(--bg-soft);border-radius:10px;padding:14px 16px}
   .hai-lp .c-card .res b{display:block;font-size:13px;color:var(--sub);margin-bottom:4px}
   .hai-lp .outputs{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:36px}
@@ -713,7 +713,7 @@
 <!-- ================= Fixed header ================= -->
 <header class="hai-header">
   <div class="wrap">
-    <a class="h-logo" href="#top"><img src="data:image/png;base64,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" alt="HumanAI Convergence Education Institute logo" width="33" height="20"><span class="logo-full">HumanAI Convergence Education Institute</span><span class="logo-short">HumanAI Institute</span></a>
+    <a class="h-logo" href="#top"><img src="data:image/png;base64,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" alt="" width="33" height="20"><span class="logo-full">HumanAI Convergence Education Institute</span><span class="logo-short">HumanAI Institute</span></a>
     <input type="checkbox" id="hai-nav" class="nav-toggle" aria-label="Open menu">
     <nav class="h-nav" aria-label="Main menu" onclick="document.getElementById('hai-nav').checked=false">
       <a href="#programs">Programs</a>
@@ -754,7 +754,7 @@
         <a class="btn btn-primary" href="#contact">Request a syllabus &amp; quote</a>
         <a class="btn btn-ghost" href="#programs">View programs &amp; materials</a>
       </div>
-      <p class="reassure">You can start a conversation before the topic and dates are settled. <a href="ai-training-request-guide.html" hreflang="ko" lang="ko">See what a request needs and how quotes are set (Korean)</a></p>
+      <p class="reassure">You can start a conversation before the topic and dates are settled. <a href="/ai-training-request-guide.html" hreflang="ko" lang="ko">See what a request needs and how quotes are set (Korean)</a></p>
       <a class="diag-link" href="#diagnosis">Not sure which program fits? → 3-minute AX assessment</a>
 
       <ul class="checks">
@@ -844,7 +844,7 @@
       <div class="b-card"><div class="num">BENEFIT 03</div><h3>A complete practice workbook set</h3>
         <p>Slides, instructor notes and worksheets come as one set, so participants can repeat the exercises on their own later.</p></div>
       <div class="b-card"><div class="num">BENEFIT 04</div><h3>Designed for each audience</h3>
-        <p>Curricula are rebuilt for civil servants, teachers, company staff and executives, and for the session length you have.</p></div>
+        <p>Curricula are rebuilt for civil servants, teachers, company staff and executives, and to fit the session length you have.</p></div>
     </div>
   </div>
 </section>
@@ -854,11 +854,11 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">The HAI method</span>
-      <h2 class="sec-title">Not training where AI takes over,<br>but training that <span class="hl">builds human judgement and execution</span></h2>
+      <h2 class="sec-title">Not training where AI takes over,<br>but training that <span class="hl">builds human judgment and execution</span></h2>
       <p class="sec-sub">Every course runs in four stages. It does not stop at producing an output — participants also learn how a person reviews it and takes responsibility for it.</p>
     </div>
     <ol class="m-grid">
-      <li><span class="m-no">STEP 1</span><h3>Understand</h3><p>Tell apart the work AI can help with and the points that need caution.</p><div class="m-ex">e.g. listing your team's repetitive tasks</div></li>
+      <li><span class="m-no">STEP 1</span><h3>Understand</h3><p>Distinguish the work AI can help with from the points that need caution.</p><div class="m-ex">e.g. listing your team's repetitive tasks</div></li>
       <li><span class="m-no">STEP 2</span><h3>Build</h3><p>Write prompts with real work material and finish an actual output.</p><div class="m-ex">e.g. report draft · press release · analysis table</div></li>
       <li><span class="m-no">STEP 3</span><h3>Review together</h3><p>Check facts, sources and security risks in AI output, and give each other feedback.</p><div class="m-ex">e.g. source verification · personal data removed</div></li>
       <li><span class="m-no">STEP 4</span><h3>Apply at work</h3><p>Turn the prompts and tools you built into a plan you can use tomorrow.</p><div class="m-ex">e.g. your own prompt library · automation tools</div></li>
@@ -877,7 +877,7 @@
         <li><span>01 · AI literacy</span><b>Start by understanding AI</b><p>Distinguish what AI does well from where it tends to be wrong, and set the scope of use that fits your work.</p></li>
         <li><span>02 · Verifying output</span><b>Never take a plausible answer as fact</b><p>Every exercise includes a routine for checking facts, figures and sources in AI answers.</p><p><a href="/public-ai-training.html#answer-verification-practice" hreflang="ko" lang="ko">Public-sector answer verification exercise (Korean)</a></p></li>
         <li><span>03 · Data privacy</span><b>Sensitive information is never entered</b><p>Personal, confidential and non-public material is never entered; practice material is de-identified to match the organization's security policy.</p></li>
-        <li><span>04 · Responsibility and ethics</span><b>A person makes the final call</b><p>Final judgement and responsibility for AI output rest with people. Copyright and fair-use principles are covered too.</p></li>
+        <li><span>04 · Responsibility and ethics</span><b>A person makes the final call</b><p>Final judgment and responsibility for AI output rest with people. Copyright and fair-use principles are covered too.</p></li>
       </ol>
       <p style="margin:18px 0 0;font-size:15px">Want to go deeper on data privacy? → <a href="#contact" style="color:var(--blue);font-weight:700;text-decoration:underline">Request the data-privacy curriculum for the AI era (PDF)</a></p>
     </div>
@@ -899,12 +899,12 @@
         <div class="t-body">
           <p class="for">AI training for civil servants · central ministries, local governments, offices of education, teachers</p>
           <ul>
-            <li>AI use rules by information class, and today's tools</li>
+            <li>AI use rules by information classification, and today's tools</li>
             <li>Faster reports, citizen inquiry replies and official templates</li>
-            <li>Analysing legislation and policy material with Gemini Notebook</li>
+            <li>Analyzing legislation and policy material with Gemini Notebook</li>
             <li class="pv"><b>Data privacy</b> · de-identifying citizen data, agent decision-making</li>
           </ul>
-          <div class="deliv">AI use checklist by information class</div>
+          <div class="deliv">AI use checklist by information classification</div>
           <div class="tags"><span>#AIBasicAct</span><span>#ReportEfficiency</span><span>#PolicyAnalysis</span></div>
           <a class="t-link" href="/public-ai-training.html" hreflang="ko" lang="ko">Public-sector AI program (Korean) <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
@@ -988,10 +988,10 @@
       <div class="d-card" aria-label="Sample assessment result">
         <div class="d-head"><span>Sample result</span><b>AX stage 4</b></div>
         <ol class="d-steps">
-          <li><i>1</i><span><b>Exploring</b>AI is being tried experimentally</span></li>
-          <li class="on"><i>2</i><span><b>Spreading</b>AI use is spreading department by department</span></li>
-          <li><i>3</i><span><b>Applying</b>AI is applied to core work</span></li>
-          <li><i>4</i><span><b>Embedded</b>AI use has become standard practice</span></li>
+          <li><i>1</i><span><b>Exploring</b> AI is being tried experimentally</span></li>
+          <li class="on"><i>2</i><span><b>Spreading</b> AI use is spreading department by department</span></li>
+          <li><i>3</i><span><b>Applying</b> AI is applied to core work</span></li>
+          <li><i>4</i><span><b>Embedded</b> AI use has become standard practice</span></li>
         </ol>
         <p class="d-out">The result screen shows scores by area and the training programs recommended for your stage.</p>
       </div>
@@ -1004,7 +1004,7 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Instructor</span>
-      <h2 class="sec-title">Dr. Miju Bae designs AX transformation training,<br>and <span class="hl">teaches it herself</span></h2>
+      <h2 class="sec-title">Dr. Miju Bae designs AX transformation training<br>and <span class="hl">teaches it herself</span></h2>
       <p class="sec-sub">From program planning to teaching and practice workbooks, the lead instructor is responsible end to end.</p>
     </div>
 
@@ -1048,7 +1048,7 @@
     <ol class="ops-grid">
       <li><span>Design &amp; lead</span><b>The lead instructor owns it to the end</b><p>From pre-assessment to curriculum and final output review, Dr. Bae leads directly.</p></li>
       <li><span>Parallel classes</span><b>Partner instructors co-teach</b><p>Programs split into several classes or sessions run on the same curriculum.</p></li>
-      <li><span>Consistent quality</span><b>The same output, whichever instructor</b><p>The same slides, workbooks and assessment criteria keep quality level across classes.</p></li>
+      <li><span>Consistent quality</span><b>The same output, whichever instructor</b><p>The same slides, workbooks and assessment criteria keep the quality level consistent across classes.</p></li>
       <li><span>Reporting</span><b>Results reported session by session</b><p>Intent to use before and after training, exercise completion and satisfaction are summarized in a results report.</p></li>
     </ol>
     <p class="ops-note">Partner instructor profiles are provided with the proposal. <a href="#contact">Request a long-term program proposal</a></p>
@@ -1064,15 +1064,15 @@
     </div>
     <div class="case-grid">
       <div class="c-card"><div class="who">CASE 01 · PUBLIC SECTOR</div><h3>Vibe coding for work automation</h3>
-        <p class="task"><b>Challenge</b>Reducing the time spent on official documents and repetitive tasks</p>
+        <p class="task"><b>Challenge</b> Reducing the time spent on official documents and repetitive tasks</p>
         <div class="res"><b>Output</b>Each participant finished an automation prototype for official documents and repetitive work</div>
         <p class="task"><a href="/public-ai-training.html#public-training-cases" hreflang="ko" lang="ko">Public-sector AI training cases (Korean)</a></p></div>
       <div class="c-card"><div class="who">CASE 02 · ENTERPRISE &amp; EXECUTIVES</div><h3>AI maturity assessment</h3>
-        <p class="task"><b>Challenge</b>Understanding differing AI maturity across departments and deciding the order of adoption</p>
+        <p class="task"><b>Challenge</b> Understanding differing AI maturity across departments and deciding the order of adoption</p>
         <div class="res"><b>Output</b>An assessment report with department gaps and adoption priorities</div>
         <p class="task"><a href="/executive-ax-training.html#executive-ax-cases" hreflang="ko" lang="ko">Corporate AX transformation cases (Korean)</a></p></div>
       <div class="c-card"><div class="who">CASE 03 · CENTRAL GOVERNMENT</div><h3>AI for policy communication</h3>
-        <p class="task"><b>Challenge</b>Turning complex policy material into content citizens can understand</p>
+        <p class="task"><b>Challenge</b> Turning complex policy material into content citizens can understand</p>
         <div class="res"><b>Output</b>Policy material converted into key messages, press releases and card news</div>
         <p class="task"><a href="/case-mcst.html" hreflang="ko" lang="ko">Ministry of Culture, Sports and Tourism case (Korean)</a></p></div>
     </div>
@@ -1107,7 +1107,7 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Press</span>
-      <h2 class="sec-title">Dr. Miju Bae, whose training the press has covered</h2>
+      <h2 class="sec-title">Dr. Miju Bae's training, as covered in the press</h2>
       <p class="sec-sub">Generative AI training delivered for public institutions, companies and newsrooms has been reported in the media.</p>
     </div>
     <details class="press-box">
@@ -1127,7 +1127,7 @@
           <div class="ttl">"AI is now a civil servant's teammate": Mapo-gu Office runs generative AI training for senior managers</div><span class="go">Read the original ↗</span></a></li>
         <li><a href="https://www.fntoday.co.kr/news/articleView.html?idxno=346579" target="_blank" rel="noopener">
           <div class="meta"><b>Finance Today</b><span>2025.03.05</span><span class="tag">Public sector</span></div>
-          <div class="ttl">Samcheok City completes "smart administration with generative AI" staff capability training</div><span class="go">Read the original ↗</span></a></li>
+          <div class="ttl">Samcheok City completes staff training on "smart administration with generative AI"</div><span class="go">Read the original ↗</span></a></li>
         <li><a href="https://www.domin.co.kr/news/articleView.html?idxno=1494716" target="_blank" rel="noopener">
           <div class="meta"><b>Jeonbuk Domin Ilbo</b><span>2024.12.08</span><span class="tag">Lecture</span></div>
           <div class="ttl">Miju Bae of the Future Education Convergence Institute: "Lead future business with generative AI"</div><span class="go">Read the original ↗</span></a></li>
@@ -1153,13 +1153,13 @@
     </div>
     <div class="faq-list">
       <details open><summary>How is this different from ordinary generative AI training?</summary>
-        <p>Ordinary training centres on a tool's features and how to use them. Our courses start from the organization's problem and its real work.</p></details>
+        <p>Ordinary training centers on a tool's features and how to use them. Our courses start from the organization's problem and its real work.</p></details>
       <details><summary>Do you train civil servants?</summary>
         <p>Yes. We train officials in central ministries, local governments and offices of education to use generative AI for official documents, reports, policy material and citizen inquiry replies. The scope of practice is adjusted to the organization's security policy and approved tools.</p></details>
       <details><summary>Can staff who have never used AI join?</summary>
         <p>Yes. Beginners are walked through signing in, the basic screen, writing a prompt, uploading a file and revising the result, step by step.</p></details>
       <details><summary>Which AI tools are used?</summary>
-        <p>Depending on the purpose and the organization's environment: ChatGPT, Gemini, Claude, Gemini Notebook and others.</p></details>
+        <p>It depends on the purpose and the organization's environment: ChatGPT, Gemini, Claude, Gemini Notebook and others.</p></details>
       <details><summary>Do participants need paid accounts?</summary>
         <p>For smooth practice, yes. The latest models and features such as file analysis, deep research and agents work reliably on paid plans, while free accounts can hit usage limits mid-exercise. We confirm the tools and plans needed after the pre-survey and before the training.</p></details>
       <details><summary>Is generative AI safe to use in the public sector?</summary>
@@ -1201,7 +1201,7 @@
           <p>The program brochure, the data-privacy curriculum and the one-page methodology summary are sent by email. They can also be used for internal briefings.</p>
           <p style="margin:12px 0 14px;font-size:13px">Email us with the subject "Materials request" and tell us which document you need. We reply with the PDF.</p>
           <a class="btn btn-ghost" style="display:flex;justify-content:center;text-align:center" href="mailto:orthia66@gmail.com?subject=Materials%20request%20%E2%80%93%20HumanAI%20Convergence%20Education%20Institute">Request the brochure by email ✉</a>
-          <p style="margin:8px 0 0;font-size:13px">Program brochure · 14 pages · public &amp; corporate interests · four track curricula · six tools · workbook sample</p>
+          <p style="margin:8px 0 0;font-size:13px">Program brochure · 14 pages · public &amp; corporate interests · four-track curricula · six tools · workbook sample</p>
           <p style="margin:8px 0 0;font-size:13px">Data-privacy curriculum · 8 pages · 2026 revision · mock-training sheet</p>
           <p style="margin:8px 0 0;font-size:13px">Methodology summary · 1 page · work × AI × responsibility · training flow</p>
         </div>
@@ -1337,7 +1337,7 @@
     <div class="foot-grid">
       <div>
         <div class="brand"><span class="f-logo"><img src="data:image/png;base64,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" alt="" width="33" height="20"></span>HumanAI Convergence Education Institute</div>
-        <p class="slogan">We design human growth, and change the way work is done with AI.</p>
+        <p class="slogan">We design human growth and change the way work is done with AI.</p>
         <p style="margin-top:6px;font-size:13px;letter-spacing:1px;opacity:.6">AX TRANSFORMATION PARTNER</p>
       </div>
       <div>
@@ -1376,7 +1376,7 @@
   <a class="f2" href="tel:+821063985354" aria-label="Call +82 10-6398-5354">📞 Call us</a>
 </nav>
 
-<!-- English hero motion toggle (same behaviour as the Korean page) -->
+<!-- English hero motion toggle (same behavior as the Korean page) -->
 <script>
 (() => {
   const hero = document.querySelector('.hero');
@@ -1448,20 +1448,20 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    {"@type":"Question","name":"How is this different from ordinary generative AI training?","acceptedAnswer":{"@type":"Answer","text":"Ordinary training centres on a tool's features and how to use them. Our courses start from the organization's problem and its real work."}},
+    {"@type":"Question","name":"How is this different from ordinary generative AI training?","acceptedAnswer":{"@type":"Answer","text":"Ordinary training centers on a tool's features and how to use them. Our courses start from the organization's problem and its real work."}},
     {"@type":"Question","name":"Do you train civil servants?","acceptedAnswer":{"@type":"Answer","text":"Yes. We train officials in central ministries, local governments and offices of education to use generative AI for official documents, reports, policy material and citizen inquiry replies. The scope of practice is adjusted to the organization's security policy and approved tools."}},
     {"@type":"Question","name":"Can staff who have never used AI join?","acceptedAnswer":{"@type":"Answer","text":"Yes. Beginners are walked through signing in, the basic screen, writing a prompt, uploading a file and revising the result, step by step."}},
-    {"@type":"Question","name":"Which AI tools are used?","acceptedAnswer":{"@type":"Answer","text":"Depending on the purpose and the organization's environment: ChatGPT, Gemini, Claude, Gemini Notebook and others."}},
+    {"@type":"Question","name":"Which AI tools are used?","acceptedAnswer":{"@type":"Answer","text":"It depends on the purpose and the organization's environment: ChatGPT, Gemini, Claude, Gemini Notebook and others."}},
     {"@type":"Question","name":"Do participants need paid accounts?","acceptedAnswer":{"@type":"Answer","text":"For smooth practice, yes. The latest models and features such as file analysis, deep research and agents work reliably on paid plans, while free accounts can hit usage limits mid-exercise. We confirm the tools and plans needed after the pre-survey and before the training."}},
     {"@type":"Question","name":"Is generative AI safe to use in the public sector?","acceptedAnswer":{"@type":"Answer","text":"The organization's security policy and approved tools come first. When real institutional material is used, personal, confidential and non-public information is always removed or de-identified."}},
     {"@type":"Question","name":"Can we do vibe coding without coding experience?","acceptedAnswer":{"@type":"Answer","text":"Yes. Vibe coding means designing features by talking with AI in natural language, so staff with no development background can take part."}},
-    {"@type":"Question","name":"What output remains after the training?","acceptedAnswer":{"@type":"Answer","text":"Public-sector teams leave with report, official-document and press-release drafts in their own formats, citizen-inquiry reply templates and source summaries of policy and legislation. Companies leave with a prompt library by job function, plans and report decks, data analysis reports and automation prototypes. In every course participants also draft a generative AI usage policy, a de-identification checklist and a data-leak response checklist, and the training manager receives a results report."}},
+    {"@type":"Question","name":"What output remains after the training?","acceptedAnswer":{"@type":"Answer","text":"Public-sector teams leave with report, official-document and press-release drafts in their own formats, citizen-inquiry reply templates and source summaries of policy and legislation. Companies leave with a prompt library by job function, plans and report decks, data analysis reports and automation prototypes. In every course participants also draft a generative AI usage policy, a de-identification checklist and a data-leak response checklist, and the training manager receives a results report (intent to use before and after, exercise completion, satisfaction)."}},
     {"@type":"Question","name":"Can you run long-term programs or large courses split into several classes?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dr. Bae designs and leads the curriculum, and partner instructors run parallel classes and multi-session courses with the same materials and workbooks. Results are reported for each session."}},
     {"@type":"Question","name":"How is the training fee set?","acceptedAnswer":{"@type":"Answer","text":"It depends on training hours, number of participants, venue, custom curriculum design, pre-assessment, materials, the results report and whether follow-up consulting is included."}},
     {"@type":"Question","name":"How do we book an AI instructor?","acceptedAnswer":{"@type":"Answer","text":"Send the audience, headcount and preferred dates through the form, by phone or by email, and Dr. Bae will come back with a curriculum and a plan. An instructor CV, syllabus and quotation are provided with it."}},
-    {"@type":"Question","name":"Can corporate training follow each department's work?","acceptedAnswer":{"@type":"Answer","text":"Yes. After a common foundation, participants move into exercises for planning, sales, production, quality and other functions."}},
+    {"@type":"Question","name":"Can corporate training follow each department's work?","acceptedAnswer":{"@type":"Answer","text":"Yes. After a common foundation, participants move into exercises for planning, sales, production, quality and other functions. In the KG Chemi AI LAB program, each department's own work became the exercise."}},
     {"@type":"Question","name":"What does AI governance training for companies and public institutions produce?","acceptedAnswer":{"@type":"Answer","text":"A draft generative AI usage policy covering which tools are approved, what material may be entered, who reviews and approves output, and how an incident is reported."}},
-    {"@type":"Question","name":"What do students learn in AI ethics and literacy classes?","acceptedAnswer":{"@type":"Answer","text":"They check what AI use is allowed in each course and learn how to disclose which tools were used and how. Team projects cover copyright and personal data protection as well. They verify that the references AI suggests actually exist and compare quotations and figures with the original source."}}
+    {"@type":"Question","name":"What do students learn in AI ethics and literacy classes?","acceptedAnswer":{"@type":"Answer","text":"They check what AI use is allowed in each course and learn how to disclose which tools were used and how. Team projects cover copyright and personal data protection as well. They verify that the references AI suggests actually exist and compare quotations and figures with the original source; anything unverified is checked further before it is cited."}}
   ]
 }
 </script>
