@@ -4,10 +4,10 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CZE89GTQZR"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CZE89GTQZR');</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generative AI Training for Public Institutions &amp; Companies | Dr. Miju Bae · HumanAI Convergence Education Institute</title>
+<title>Generative AI Training for Public Institutions, Companies &amp; Universities | Dr. Miju Bae · HumanAI Convergence Education Institute</title>
 <meta name="description" content="Dr. Miju Bae designs generative AI and AX transformation training around your organization's real work. Hands-on practice with reports and official documents, proven training cases, and tailored syllabi and quotes.">
 <meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:site_name" content="HumanAI Convergence Education Institute">
-<meta property="og:title" content="Generative AI Training for Public Institutions &amp; Companies | Dr. Miju Bae">
+<meta property="og:title" content="Generative AI Training for Public Institutions, Companies &amp; Universities | Dr. Miju Bae">
 <meta property="og:description" content="Practice on your real work, and leave with output your team can use the next day. Tailored AX training for public institutions and companies.">
 <meta property="og:image" content="https://www.humanai-edu.kr/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -234,6 +234,14 @@
 
   /* ---------- 5. 교육 트랙 3종 + 커리큘럼 다운로드 (혜택 섹션 ②) ---------- */
   .hai-lp .tracks{padding:100px 0;background:var(--bg-soft)}
+  .hai-lp .university-track{margin-top:16px;scroll-margin-top:120px}
+  .hai-lp .university-paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:18px}
+  .hai-lp .university-paths h4{font-size:18px;color:var(--navy)}
+  .hai-lp .university-paths ol{padding-left:24px;margin:12px 0 18px}
+  .hai-lp .university-paths ol li{padding-left:4px}
+  .hai-lp .university-paths ol li::before{content:none}
+  .hai-lp .university-note{margin-top:12px}
+  @media(max-width:740px){.hai-lp .university-paths{grid-template-columns:1fr}}
   .hai-lp .track-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
   .hai-lp .t-card{background:#fff;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;
     border:1px solid var(--line)}
@@ -739,7 +747,7 @@
 <div class="site-slogan">
   <div class="wrap">
     <div class="site-slogan-title">Tailored generative AI training</div>
-    <div class="site-slogan-audience">For ministries, local governments, public institutions and companies</div>
+    <div class="site-slogan-audience">For ministries, local governments, public institutions, companies and universities</div>
   </div>
 </div>
 
@@ -892,7 +900,7 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Programs</span>
-      <h2 class="sec-title" style="margin-top:16px">From public-sector to enterprise AI training,<br>four tracks designed by audience</h2>
+      <h2 class="sec-title" style="margin-top:16px">Generative AI training for public institutions, businesses and universities<br>Five tracks for different audiences</h2>
       <p class="sec-sub">Participants apply the newest features of ChatGPT, Claude, Gemini and other tools to real work,<br>and <b>data privacy</b> practice is included in every track.</p>
     </div>
 
@@ -962,6 +970,44 @@
         </div>
       </div>
     </div>
+
+    <section class="t-card university-track" id="university-ai" aria-labelledby="university-ai-title">
+      <div class="t-top">
+        <small>TRACK 05 · UNIVERSITY</small>
+        <h3 id="university-ai-title">Generative AI Training for Universities</h3>
+      </div>
+      <div class="t-body">
+        <p><strong>Both programs are tailored to participants.</strong> Faculty training is designed around course objectives, assignments and assessment methods. Student training is adapted to the discipline, year of study, AI experience and learning or research goals.</p>
+        <div class="university-paths">
+          <div>
+            <h4>For Faculty · Teaching and Assessment</h4>
+            <ul>
+              <li>Design learning activities and formative assessments around course objectives.</li>
+              <li>Use Gemini to define assessment criteria, write observable performance descriptors and check for ambiguity.</li>
+              <li>Build a Gemini Canvas assessment assistant that organizes evidence and drafts feedback from sample submissions.</li>
+              <li>Write syllabus guidance on when students may use AI and how to disclose its use.</li>
+            </ul>
+            <div class="deliv">Lesson plan, assessment rubric and assessment assistant prototype</div>
+            <p class="university-note">Make AI use rules and assessment criteria clear before students begin. Evaluate how students verify evidence and justify their decisions. AI can organize evidence and draft feedback. Faculty determine final grades.</p>
+            <a class="t-link" href="https://miso66.tistory.com/81" hreflang="ko">Read the university assessment workshop recap (Korean)</a>
+          </div>
+          <div>
+            <h4>For Undergraduate and Graduate Students · Learning and Research</h4>
+            <p class="for university-note">Sample five-session program for the natural sciences</p>
+            <ol>
+              <li>Principles for using generative AI in research and learning, and precise prompt design</li>
+              <li>Literature search, source-checked summaries and structured literature reviews</li>
+              <li>Organizing and visualizing public or synthetic experimental data, and interpreting statistics</li>
+              <li>Drafting research reports, assignments and presentations, and automating routine research administration</li>
+              <li>Building a research assistant agent, with research ethics and fact-checking</li>
+            </ol>
+            <div class="deliv">Literature review matrix, data visualization and research assistant prototype</div>
+          </div>
+        </div>
+        <p class="for university-note">Exercises use public or synthetic materials. Participants verify citations and figures against the original sources.</p>
+        <a class="t-link" href="#contact">Ask about tailored university training</a>
+      </div>
+    </section>
 
     <div class="cta-band">
       <div>
@@ -1236,12 +1282,13 @@
             <label><input type="checkbox" name="tracks" value="Tailored AI practice for companies"><span>Tailored AI practice for companies</span></label>
             <label><input type="checkbox" name="tracks" value="AX strategy and leadership"><span>AX strategy &amp; leadership</span></label>
             <label><input type="checkbox" name="tracks" value="Work automation and AI agents"><span>Work automation &amp; AI agents</span></label>
+            <label><input type="checkbox" name="tracks" value="Generative AI training for universities"><span>Generative AI training for universities</span></label>
             <label><input type="checkbox" name="tracks" value="Not sure yet"><span>Not sure yet</span></label>
           </div>
         </fieldset>
         <div class="f-row">
           <div class="f"><label for="tg">Audience</label>
-            <select id="tg" name="audience"><option value="">Select</option><option>Civil servants</option><option>Teachers &amp; school staff</option><option>Company staff</option><option>Team leads &amp; managers</option><option>Executives</option><option>General public</option><option>Other</option></select></div>
+            <select id="tg" name="audience"><option value="">Select</option><option>Civil servants</option><option>Teachers &amp; school staff</option><option>University faculty</option><option>Undergraduate students</option><option>Graduate students</option><option>Company staff</option><option>Team leads &amp; managers</option><option>Executives</option><option>General public</option><option>Other</option></select></div>
           <div class="f"><label for="bg">Budget</label><input id="bg" name="budget" maxlength="100" placeholder="e.g. around KRW 3,000,000 / not decided"></div>
         </div>
         <div class="f"><label for="ms">Topic and message</label><textarea id="ms" name="message" placeholder="Only what you already know is fine.&#10;e.g. 3 hours in November, 30 people, report writing practice / not decided yet"></textarea></div>
@@ -1351,6 +1398,7 @@
           <li><a href="#programs">Tailored AI practice for companies</a></li>
           <li><a href="#programs">AX strategy &amp; leadership</a></li>
           <li><a href="#programs">Work automation &amp; AI agents</a></li>
+          <li><a href="#university-ai">Generative AI training for universities</a></li>
           <li><a href="#principles">AI literacy</a></li>
           <li><a href="#principles">AI ethics</a></li>
           <li><a href="#principles">Data privacy</a></li>
