@@ -250,6 +250,20 @@
   .hai-lp .t-card:nth-child(3) .t-top{background:linear-gradient(135deg,#0A1A33,#1E5BD8)}
   .hai-lp .t-card:nth-child(4) .t-top{background:linear-gradient(135deg,#123B7A,#2563EB)}
   .hai-lp .t-body .lv{display:inline-block;font-size:13px;font-weight:700;color:#fff;background:var(--navy);padding:2px 8px;border-radius:4px;margin-bottom:6px}
+  .hai-lp .track-group{margin-top:36px}
+  .hai-lp .track-group > h3{font-size:clamp(20px,2.4vw,26px);color:var(--navy)}
+  .hai-lp .track-group > p{margin-top:6px}
+  .hai-lp .track-group .track-grid{grid-template-columns:1fr;margin-top:14px}
+  .hai-lp .track-group .university-track{margin-top:0}
+  .hai-lp .track-grid summary{display:block;position:relative;cursor:pointer;list-style:none;padding:16px 54px 16px 22px}
+  .hai-lp .track-grid summary::-webkit-details-marker{display:none}
+  .hai-lp .track-grid summary::after{content:"";position:absolute;right:23px;top:50%;width:10px;height:10px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-70%) rotate(45deg)}
+  .hai-lp .track-grid details[open] summary::after{transform:translateY(-20%) rotate(225deg)}
+  .hai-lp .track-grid summary:focus-visible{outline:3px solid white;outline-offset:-5px}
+  .hai-lp .track-audience,.hai-lp .track-result{display:block;font-size:14px;margin-top:4px}
+  .hai-lp .track-result{font-weight:700}
+  .hai-lp .university-track-link{display:inline-flex;align-items:center;min-height:44px;color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .hai-lp .cta-band p a{text-decoration:underline;text-underline-offset:3px}
   .hai-lp .t-top small{font-size:13px;opacity:.8;font-weight:600}
   .hai-lp .t-top h3{font-size:22px;font-weight:800;margin-top:6px;letter-spacing:-.5px}
   .hai-lp .t-body{padding:24px 26px 28px;display:flex;flex-direction:column;flex:1}
@@ -760,10 +774,12 @@
     <div>
       <span class="eyebrow">Dr. Miju Bae · AX transformation training designer</span>
       <h1 class="hero-slogan">AI for people,<br><span class="hl">a partner in your work</span></h1>
+      <p class="reassure"><strong>Hands-on generative AI training tailored to your organization as AI evolves.</strong></p>
+      <p class="reassure">Depending on the program, participants create draft official documents and reports, role-specific prompts and automation prototypes, or assessment rubrics and literature review matrices.</p>
 
       <div class="cta-row">
         <a class="btn btn-primary" href="#contact">Request a syllabus &amp; quote</a>
-        <a class="btn btn-ghost" href="#programs">View programs &amp; materials</a>
+        <a class="btn btn-ghost" href="#programs">Explore training programs</a>
       </div>
       <p class="reassure">You can start a conversation before the topic and dates are settled. <a href="/ai-training-request-guide.html" hreflang="ko" lang="ko">See what a request needs and how quotes are set (Korean)</a></p>
       <a class="diag-link" href="#diagnosis">Not sure which program fits? → 3-minute AX assessment</a>
@@ -845,11 +861,11 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">How we solve it</span>
-      <h2 class="sec-title" style="margin-top:16px">What you build in the room<br><span class="hl">goes straight into tomorrow's work</span>.</h2>
+      <h2 class="sec-title" style="margin-top:16px">Create work outputs, then<br><span class="hl">review them before use</span></h2>
     </div>
     <div class="benefit-grid">
       <div class="b-card"><div class="num">BENEFIT 01</div><h3>Practice on real work</h3>
-        <p>Participants use their own reports, official documents and plans as the exercise, and finish with a real output.</p></div>
+        <p>Participants practice with tasks such as drafting reports, official documents and proposals. Before using their drafts, they check facts, figures, sources and personal data, and follow their organization’s review and approval process.</p></div>
       <div class="b-card"><div class="num">BENEFIT 02</div><h3>Current AI tools, compared hands-on</h3>
         <p>ChatGPT, Gemini, Claude and Gemini Notebook are compared task by task, so participants learn which tool fits which job.</p></div>
       <div class="b-card"><div class="num">BENEFIT 03</div><h3>A complete practice workbook set</h3>
@@ -857,6 +873,31 @@
       <div class="b-card"><div class="num">BENEFIT 04</div><h3>Designed for each audience</h3>
         <p>Curricula are rebuilt for civil servants, teachers, company staff and executives, and to fit the session length you have.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- ================= CASES ================= -->
+<section class="cases" id="cases">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow">Training cases</span>
+      <h2 class="sec-title">After the training, <span class="hl">real work output</span> remains</h2>
+    </div>
+    <div class="case-grid">
+      <div class="c-card"><div class="who">CASE 01 · PUBLIC SECTOR</div><h3>Vibe coding for work automation</h3>
+        <p class="task"><b>Challenge</b> Reducing the time spent on official documents and repetitive tasks</p>
+        <div class="res"><b>Output</b>Each participant finished an automation prototype for official documents and repetitive work</div>
+        <p class="task"><a href="/public-ai-training.html#public-training-cases" hreflang="ko" lang="ko">Public-sector AI training cases (Korean)</a></p></div>
+      <div class="c-card"><div class="who">CASE 02 · ENTERPRISE &amp; EXECUTIVES</div><h3>AI maturity assessment</h3>
+        <p class="task"><b>Challenge</b> Understanding differing AI maturity across departments and deciding the order of adoption</p>
+        <div class="res"><b>Output</b>An assessment report with department gaps and adoption priorities</div>
+        <p class="task"><a href="/executive-ax-training.html#executive-ax-cases" hreflang="ko" lang="ko">Corporate AX transformation cases (Korean)</a></p></div>
+      <div class="c-card"><div class="who">CASE 03 · CENTRAL GOVERNMENT</div><h3>AI for policy communication</h3>
+        <p class="task"><b>Challenge</b> Turning complex policy material into content citizens can understand</p>
+        <div class="res"><b>Output</b>Policy material converted into key messages, press releases and card news</div>
+        <p class="task"><a href="/case-mcst.html" hreflang="ko" lang="ko">Ministry of Culture, Sports and Tourism case (Korean)</a></p></div>
+    </div>
+    <div class="outputs"><span>Reports</span><span>Policy material</span><span>Data analysis</span><span>Work automation</span></div>
   </div>
 </section>
 
@@ -900,35 +941,46 @@
   <div class="wrap">
     <div class="center">
       <span class="eyebrow">Programs</span>
-      <h2 class="sec-title" style="margin-top:16px">Generative AI training for public institutions, businesses and universities<br>Five tracks for different audiences</h2>
-      <p class="sec-sub">Participants apply the newest features of ChatGPT, Claude, Gemini and other tools to real work,<br>and <b>data privacy</b> practice is included in every track.</p>
+      <h2 class="sec-title" style="margin-top:16px">Generative AI training for your organization</h2>
+      <p class="sec-sub">Explore training by audience or by the AI adoption or automation challenge you want to address. Every track covers data privacy and output review.</p>
     </div>
 
-    <div class="track-grid">
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 01 · PUBLIC</small><h3>AI for public-sector work</h3></div>
-        <div class="t-body">
-          <p class="for">AI training for civil servants · central ministries, local governments, offices of education, teachers</p>
+    <section class="track-group" aria-labelledby="tracks-by-audience">
+      <h3 id="tracks-by-audience">Training by institution and audience</h3>
+      <p>Practice with the documents, data or course assignments participants actually work with.</p>
+      <div class="track-grid">
+        <details class="t-card" name="training-track">
+          <summary class="t-top">
+            <h3>AI for public-sector work</h3>
+            <small>TRACK 01 · PUBLIC</small>
+            <span class="track-audience">AI training for civil servants · central ministries, local governments, offices of education, teachers</span>
+            <span class="track-result">Draft official documents and reports, plus an AI use checklist</span>
+          </summary>
+          <div class="t-body">
           <ul>
-            <li>AI use rules by information classification, and today's tools</li>
-            <li>Faster reports, citizen inquiry replies and official templates</li>
+            <li>Draft official documents and reports using institutional templates</li>
+            <li>Draft responses to citizen inquiries using institutional templates</li>
             <li>Analyzing legislation and policy material with Gemini Notebook</li>
-            <li class="pv"><b>Data privacy</b> · de-identifying citizen data, agent decision-making</li>
+            <li class="pv"><b>Data privacy</b> · classifying information, de-identifying citizen data and checking facts and sources</li>
           </ul>
           <div class="deliv">AI use checklist by information classification</div>
           <div class="tags"><span>#AIBasicAct</span><span>#ReportEfficiency</span><span>#PolicyAnalysis</span></div>
           <a class="t-link" href="/public-ai-training.html" hreflang="ko" lang="ko">Public-sector AI program (Korean) <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
         </div>
-      </div>
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 02 · ENTERPRISE</small><h3>Tailored AI practice for companies</h3></div>
-        <div class="t-body">
-          <p class="for">Hands-on staff and team leads, by job function and level</p>
+        </details>
+        <details class="t-card" name="training-track">
+          <summary class="t-top">
+            <h3>Tailored AI practice for companies</h3>
+            <small>TRACK 02 · ENTERPRISE</small>
+            <span class="track-audience">Hands-on staff and team leads, by job function and level</span>
+            <span class="track-result">Role-specific prompts and planning, reporting or analysis outputs</span>
+          </summary>
+          <div class="t-body">
           <ul>
             <li>Prompt and project design by job function</li>
             <li>Deep-research proposals and data analysis</li>
-            <li>Drafting report material automatically with AI agents</li>
+            <li>Drafting reports by job function and checking figures against supporting evidence</li>
             <li class="pv"><b>Data privacy</b> · protecting customer and employee data, approval steps</li>
           </ul>
           <div class="deliv">Prompts by job function · individual work result</div>
@@ -936,46 +988,15 @@
           <a class="t-link" href="/corporate-ai-training.html" hreflang="ko" lang="ko">Corporate AI program (Korean) <span aria-hidden="true">→</span></a>
           <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
         </div>
-      </div>
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 03 · LEADERSHIP</small><h3>AX strategy &amp; leadership</h3></div>
-        <div class="t-body">
-          <p class="for">Executives · department heads · managers</p>
-          <ul>
-            <li>How organizational work changes in the age of AI agents</li>
-            <li>AI adoption gaps across departments, and where to start</li>
-            <li>Criteria for delegating to agents, and leaders' responsibility</li>
-            <li class="pv"><b>Data privacy</b> · a draft generative AI usage policy</li>
-          </ul>
-          <div class="deliv">Executive decision document · draft usage policy</div>
-          <div class="tags"><span>#AXStrategy</span><span>#AdoptionPriority</span><span>#AIGovernance</span></div>
-          <a class="t-link" href="/executive-ax-training.html" hreflang="ko" lang="ko">AX transformation program (Korean) <span aria-hidden="true">→</span></a>
-          <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
-        </div>
-      </div>
-      <div class="t-card">
-        <div class="t-top"><small>TRACK 04 · AUTOMATION</small><h3>Work automation &amp; AI agents</h3></div>
-        <div class="t-body">
-          <p class="for">Staff and teams that want to cut repetitive work</p>
-          <ul>
-            <li>Finding repetitive work and designing automation</li>
-            <li>Delegating work to AI assistants (skills) and agents</li>
-            <li>Building your own work tools with vibe coding</li>
-            <li class="pv"><b>Data privacy</b> · managing agent permissions and login details</li>
-          </ul>
-          <div class="deliv">An individual automation prototype</div>
-          <div class="tags"><span>#WorkAutomation</span><span>#AIAgents</span><span>#VibeCoding</span></div>
-          <a class="t-link" href="/ai-automation-training.html" hreflang="ko" lang="ko">AI automation program (Korean) <span aria-hidden="true">→</span></a>
-          <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
-        </div>
-      </div>
-    </div>
-
-    <section class="t-card university-track" id="university-ai" aria-labelledby="university-ai-title">
-      <div class="t-top">
-        <small>TRACK 05 · UNIVERSITY</small>
-        <h3 id="university-ai-title">Generative AI Training for Universities</h3>
-      </div>
+        </details>
+        <details class="t-card university-track" name="training-track" id="university-ai">
+          <summary class="t-top">
+            <h3>Generative AI Training for Universities</h3>
+            <small>TRACK 05 · UNIVERSITY</small>
+            <span class="track-audience">Faculty, undergraduate students and graduate students</span>
+            <span class="track-result">Assessment rubrics for faculty and literature review matrices for students</span>
+            <a class="university-track-link" href="/university-ai-training-en.html">University program details →</a>
+          </summary>
       <div class="t-body">
         <p><strong>Both programs are tailored to participants.</strong> Faculty training is designed around course objectives, assignments and assessment methods. Student training is adapted to the discipline, year of study, AI experience and learning or research goals.</p>
         <div class="university-paths">
@@ -1007,12 +1028,69 @@
         <p class="for university-note">Exercises use public or synthetic materials. Participants verify citations and figures against the original sources.</p>
         <a class="t-link" href="#contact">Ask about tailored university training</a>
       </div>
+        </details>
+      </div>
     </section>
+
+    <section class="track-group" aria-labelledby="tracks-by-goal">
+      <h3 id="tracks-by-goal">AI adoption and workflow automation</h3>
+      <p>Choose AX strategy to set priorities and approval rules, or workflow automation to build a tool for repetitive work.</p>
+      <div class="track-grid">
+        <details class="t-card" name="training-track">
+          <summary class="t-top">
+            <h3>AX strategy &amp; leadership</h3>
+            <small>TRACK 03 · LEADERSHIP</small>
+            <span class="track-audience">Executives · department heads · managers</span>
+            <span class="track-result">AI adoption priorities, human approval criteria and a 30- and 90-day plan</span>
+          </summary>
+          <div class="t-body">
+          <ul>
+            <li><b>Adoption priorities</b> · Compare candidate tasks by expected impact, difficulty and data readiness, then select one pilot.</li>
+            <li><b>Delegation and approval</b> · Decide which steps AI agents can handle, which require human review and approval, and who owns them.</li>
+            <li class="pv"><b>Security and data privacy</b> · Specify approved tools and permitted inputs in a draft generative AI usage policy.</li>
+            <li><b>30- and 90-day plans</b> · In the first 30 days, compare drafting and review time, errors and rework before and after the pilot. Set criteria for expanding, refining or stopping the pilot by day 90.</li>
+          </ul>
+          <div class="deliv">AI adoption priorities · roles and approval criteria · draft usage policy · 30- and 90-day roadmap</div>
+          <div class="tags"><span>#AXStrategy</span><span>#AdoptionPriority</span><span>#AIGovernance</span></div>
+          <a class="t-link" href="/executive-ax-training.html" hreflang="ko" lang="ko">AX transformation program (Korean) <span aria-hidden="true">→</span></a>
+          <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
+        </div>
+        </details>
+        <details class="t-card" name="training-track">
+          <summary class="t-top">
+            <h3>Work automation &amp; AI agents</h3>
+            <small>TRACK 04 · AUTOMATION</small>
+            <span class="track-audience">Staff and teams that want to cut repetitive work</span>
+            <span class="track-result">A prototype that automates one recurring task</span>
+          </summary>
+          <div class="t-body">
+          <ul>
+            <li>Finding repetitive work and designing automation</li>
+            <li>Delegating work to AI assistants (skills) and agents</li>
+            <li>Building your own work tools with vibe coding</li>
+            <li class="pv"><b>Data privacy</b> · checking agent permissions and input data, and having the responsible person verify the prototype’s behavior</li>
+          </ul>
+          <div class="deliv">An individual automation prototype</div>
+          <div class="tags"><span>#WorkAutomation</span><span>#AIAgents</span><span>#VibeCoding</span></div>
+          <a class="t-link" href="/ai-automation-training.html" hreflang="ko" lang="ko">AI automation program (Korean) <span aria-hidden="true">→</span></a>
+          <a class="t-link" href="#contact">Request the detailed curriculum <span>↓</span></a>
+        </div>
+        </details>
+      </div>
+    </section>
+
+    <script>
+      function openUniversityTrack() {
+        if (location.hash === '#university-ai') document.getElementById('university-ai').open = true;
+      }
+      openUniversityTrack();
+      window.addEventListener('hashchange', openUniversityTrack);
+    </script>
 
     <div class="cta-band">
       <div>
-        <h3>It is fine if you do not know which program you need</h3>
-        <p>Tell us your organization, your audience and the work you want to improve, and we will recommend a program and a plan.</p>
+        <h3>Find the right training for your organization</h3>
+        <p>Tell us who will attend and what work they want to improve. We will suggest a program, practice outputs and a format. To check your organization’s AI readiness first, <a href="#diagnosis">try the free AX assessment</a>.</p>
       </div>
       <a class="btn btn-ghost" href="#contact">Ask about tailored training →</a>
     </div>
@@ -1025,24 +1103,25 @@
     <div class="diag-box">
       <div>
         <span class="eyebrow">Free AX assessment</span>
-        <h2 id="diag-title">Measure your organization's AI maturity<br>in three minutes</h2>
-        <p class="d-lead">AI maturity and readiness for safe operation are reviewed separately, so you can see what your organization or department should do first and which training fits.</p>
+        <h2 id="diag-title">Where should your organization start with AI?</h2>
+        <p class="d-lead">Check how your organization uses AI and how prepared it is to handle data securely and review outputs. Then see what to tackle first and what training may fit.</p>
         <ul class="d-meta"><li>⏱ About 3 minutes</li><li>📝 15 core questions</li><li>🔒 No email required</li><li>💾 Share results if you choose</li></ul>
         <p class="d-areas">AI understanding &amp; goals / Tool access &amp; learning / Application &amp; outcomes / Data management / Verification &amp; safe operation</p>
         <div class="d-cta">
           <a class="btn btn-ghost" href="https://www.humanai-edu.kr/diagnosis" target="_blank" rel="noopener" hreflang="ko" lang="ko">Start the free AX assessment (Korean) →</a>
-          <small>You can also go straight to <a href="#contact" style="color:#fff;text-decoration:underline">a training inquiry</a></small>
+          <small>Already know who will attend or which task to improve? <a href="#contact" style="color:#fff;text-decoration:underline">Ask about training →</a></small>
         </div>
       </div>
       <div class="d-card" aria-label="Sample assessment result">
-        <div class="d-head"><span>Sample result</span><b>AX stage 4</b></div>
+        <div class="d-head"><span>Sample result</span><b>Four stages of AI adoption</b></div>
         <ol class="d-steps">
           <li><i>1</i><span><b>Exploring</b> AI is being tried experimentally</span></li>
           <li class="on"><i>2</i><span><b>Spreading</b> AI use is spreading department by department</span></li>
           <li><i>3</i><span><b>Applying</b> AI is applied to core work</span></li>
           <li><i>4</i><span><b>Embedded</b> AI use has become standard practice</span></li>
         </ol>
-        <p class="d-out">The result screen shows scores by area and the training programs recommended for your stage.</p>
+        <p class="d-out">The results show AI use and readiness for safe operation, along with suggested priorities and training directions.</p>
+        <p class="d-out"><strong>How to use the results</strong><br>If teams already use AI but follow different rules for inputs and output review, first agree on approved tools, permitted inputs and who will review results. The <a href="/executive-ax-training.html" hreflang="ko" style="color:var(--blue);text-decoration:underline">AX strategy and leadership program (Korean)</a> can help you set those rules.</p>
       </div>
     </div>
   </div>
@@ -1101,31 +1180,6 @@
       <li><span>Reporting</span><b>Results reported session by session</b><p>Intent to use before and after training, exercise completion and satisfaction are summarized in a results report.</p></li>
     </ol>
     <p class="ops-note">Partner instructor profiles are provided with the proposal. <a href="#contact">Request a long-term program proposal</a></p>
-  </div>
-</section>
-
-<!-- ================= CASES ================= -->
-<section class="cases" id="cases">
-  <div class="wrap">
-    <div class="center">
-      <span class="eyebrow">Training cases</span>
-      <h2 class="sec-title">After the training, <span class="hl">real work output</span> remains</h2>
-    </div>
-    <div class="case-grid">
-      <div class="c-card"><div class="who">CASE 01 · PUBLIC SECTOR</div><h3>Vibe coding for work automation</h3>
-        <p class="task"><b>Challenge</b> Reducing the time spent on official documents and repetitive tasks</p>
-        <div class="res"><b>Output</b>Each participant finished an automation prototype for official documents and repetitive work</div>
-        <p class="task"><a href="/public-ai-training.html#public-training-cases" hreflang="ko" lang="ko">Public-sector AI training cases (Korean)</a></p></div>
-      <div class="c-card"><div class="who">CASE 02 · ENTERPRISE &amp; EXECUTIVES</div><h3>AI maturity assessment</h3>
-        <p class="task"><b>Challenge</b> Understanding differing AI maturity across departments and deciding the order of adoption</p>
-        <div class="res"><b>Output</b>An assessment report with department gaps and adoption priorities</div>
-        <p class="task"><a href="/executive-ax-training.html#executive-ax-cases" hreflang="ko" lang="ko">Corporate AX transformation cases (Korean)</a></p></div>
-      <div class="c-card"><div class="who">CASE 03 · CENTRAL GOVERNMENT</div><h3>AI for policy communication</h3>
-        <p class="task"><b>Challenge</b> Turning complex policy material into content citizens can understand</p>
-        <div class="res"><b>Output</b>Policy material converted into key messages, press releases and card news</div>
-        <p class="task"><a href="/case-mcst.html" hreflang="ko" lang="ko">Ministry of Culture, Sports and Tourism case (Korean)</a></p></div>
-    </div>
-    <div class="outputs"><span>Reports</span><span>Policy material</span><span>Data analysis</span><span>Work automation</span></div>
   </div>
 </section>
 
@@ -1210,7 +1264,7 @@
       <details><summary>Which AI tools are used?</summary>
         <p>It depends on the purpose and the organization's environment: ChatGPT, Gemini, Claude, Gemini Notebook and others.</p></details>
       <details><summary>Do participants need paid accounts?</summary>
-        <p>For smooth practice, yes. The latest models and features such as file analysis, deep research and agents work reliably on paid plans, while free accounts can hit usage limits mid-exercise. We confirm the tools and plans needed after the pre-survey and before the training.</p></details>
+        <p>It depends on the program. Free accounts can be used for basic exercises. File analysis, deep research and agent exercises may require a paid account depending on the tool, features and usage limits. Before training, we explain which accounts are needed and what can be done with free accounts.</p></details>
       <details><summary>Is generative AI safe to use in the public sector?</summary>
         <p>The organization's security policy and approved tools come first. When real institutional material is used, personal, confidential and non-public information is always removed or de-identified.</p></details>
       <details><summary>Can we do vibe coding without coding experience?</summary>
@@ -1250,7 +1304,8 @@
           <p>The program brochure, the data-privacy curriculum and the one-page methodology summary are sent by email. They can also be used for internal briefings.</p>
           <p style="margin:12px 0 14px;font-size:13px">Email us with the subject "Materials request" and tell us which document you need. We reply with the PDF.</p>
           <a class="btn btn-ghost" style="display:flex;justify-content:center;text-align:center" href="mailto:orthia66@gmail.com?subject=Materials%20request%20%E2%80%93%20HumanAI%20Convergence%20Education%20Institute">Request the brochure by email ✉</a>
-          <p style="margin:8px 0 0;font-size:13px">Program brochure · 14 pages · public &amp; corporate interests · four-track curricula · six tools · workbook sample</p>
+          <p style="margin:8px 0 0;font-size:13px">Program brochure · 14 pages · public-sector AI, corporate AI, AX strategy and workflow automation · sample workbook</p>
+          <p style="margin:8px 0 0;font-size:13px">For Track 05, see <a href="#university-ai">university training for faculty and students →</a>.</p>
           <p style="margin:8px 0 0;font-size:13px">Data-privacy curriculum · 8 pages · 2026 revision · mock-training sheet</p>
           <p style="margin:8px 0 0;font-size:13px">Methodology summary · 1 page · work × AI × responsibility · training flow</p>
         </div>
@@ -1503,7 +1558,7 @@
     {"@type":"Question","name":"Do you train civil servants?","acceptedAnswer":{"@type":"Answer","text":"Yes. We train officials in central ministries, local governments and offices of education to use generative AI for official documents, reports, policy material and citizen inquiry replies. The scope of practice is adjusted to the organization's security policy and approved tools."}},
     {"@type":"Question","name":"Can staff who have never used AI join?","acceptedAnswer":{"@type":"Answer","text":"Yes. Beginners are walked through signing in, the basic screen, writing a prompt, uploading a file and revising the result, step by step."}},
     {"@type":"Question","name":"Which AI tools are used?","acceptedAnswer":{"@type":"Answer","text":"It depends on the purpose and the organization's environment: ChatGPT, Gemini, Claude, Gemini Notebook and others."}},
-    {"@type":"Question","name":"Do participants need paid accounts?","acceptedAnswer":{"@type":"Answer","text":"For smooth practice, yes. The latest models and features such as file analysis, deep research and agents work reliably on paid plans, while free accounts can hit usage limits mid-exercise. We confirm the tools and plans needed after the pre-survey and before the training."}},
+    {"@type":"Question","name":"Do participants need paid accounts?","acceptedAnswer":{"@type":"Answer","text":"It depends on the program. Free accounts can be used for basic exercises. File analysis, deep research and agent exercises may require a paid account depending on the tool, features and usage limits. Before training, we explain which accounts are needed and what can be done with free accounts."}},
     {"@type":"Question","name":"Is generative AI safe to use in the public sector?","acceptedAnswer":{"@type":"Answer","text":"The organization's security policy and approved tools come first. When real institutional material is used, personal, confidential and non-public information is always removed or de-identified."}},
     {"@type":"Question","name":"Can we do vibe coding without coding experience?","acceptedAnswer":{"@type":"Answer","text":"Yes. Vibe coding means designing features by talking with AI in natural language, so staff with no development background can take part."}},
     {"@type":"Question","name":"What output remains after the training?","acceptedAnswer":{"@type":"Answer","text":"Public-sector teams leave with report, official-document and press-release drafts in their own formats, citizen-inquiry reply templates and source summaries of policy and legislation. Companies leave with a prompt library by job function, plans and report decks, data analysis reports and automation prototypes. In every course participants also draft a generative AI usage policy, a de-identification checklist and a data-leak response checklist, and the training manager receives a results report (intent to use before and after, exercise completion, satisfaction)."}},
