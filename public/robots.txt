@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /home-classic
 Disallow: /landing.html
+Disallow: /api/
 Disallow: /resource-verify.html
 Disallow: /api/resource-
 
