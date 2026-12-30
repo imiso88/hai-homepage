@@ -14,3 +14,7 @@ Logos are shown only to identify organizations in the site's documented educatio
 - 패스트캠퍼스: official site asset, https://storage.googleapis.com/static.fastcampus.co.kr/assets/b2c/fc-logo-light-mode.svg
 - 병무청: official site logo, https://www.mma.go.kr/images/syjy/common/ico_mma_logo.svg
 - 한국PR기업협회: official site header logo, http://kprca.or.kr/wp-content/themes/bridge-child/img/logo.png
+- 한일화학공업(주): official site footer logo (white-background version), https://www.hanzinc.com/new/images/common/f_logo.jpg
+- 동우에이치에스티(주)(동우HST): official site header logo, http://dwhst.co.kr/public/img/logo/logo.png
+- 금천씨스템(주): official site footer logo (dark-background version), http://kcsys.kr/design/default/img/main/bottom-logo.jpg
+- 타슈켄트 국립동방대학교(TSUOS): official site emblem (cropped site logo), https://tsuos.uz/wp-content/uploads/2020/07/cropped-logo-270x270.png

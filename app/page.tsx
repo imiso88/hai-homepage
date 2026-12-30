@@ -66,6 +66,10 @@ const partners = [
   { src: "/partner-logos/crown.png", alt: "크라운제과" },
   { src: "/partner-logos/kgchem.jpg", alt: "KG케미칼" },
   { src: "/partner-logos/fastcampus.svg", alt: "패스트캠퍼스" },
+  { src: "/partner-logos/hanil.jpg", alt: "한일화학공업(주)" },
+  { src: "/partner-logos/kumchun-system.jpg", alt: "금천씨스템(주)" },
+  { src: "/partner-logos/dongwoo-hst.png", alt: "동우HST" },
+  { src: "/partner-logos/tsuos.png", alt: "타슈켄트 국립동방대학교 (TSUOS)" },
 ];
 export default function Home() {
   return <>
